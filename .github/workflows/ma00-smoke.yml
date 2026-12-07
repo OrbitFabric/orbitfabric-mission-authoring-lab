@@ -1,0 +1,41 @@
+name: MA-00 preparation smoke
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pin Core
+        run: |
+          git clone https://github.com/OrbitFabric/orbitfabric.git "$RUNNER_TEMP/core"
+          git -C "$RUNNER_TEMP/core" checkout --detach 8037759580f251714b3d0ddd9b5ed7058e161d3c
+          test "$(git -C "$RUNNER_TEMP/core" rev-parse HEAD)" = 8037759580f251714b3d0ddd9b5ed7058e161d3c
+          python -m pip install "$RUNNER_TEMP/core"
+          python --version
+          pip freeze
+          orbitfabric --version
+      - name: Verify comparator and Core demo
+        run: |
+          python -m unittest discover -s tests -v
+          orbitfabric lint "$RUNNER_TEMP/core/examples/demo-3u/mission" --json "$RUNNER_TEMP/lint.json"
+          orbitfabric validate scenario "$RUNNER_TEMP/core/examples/demo-3u/scenarios/battery_low_during_payload.yaml"
+          python -m prototype.discovery > "$RUNNER_TEMP/discovery.json"
+          python -m prototype.validate "$RUNNER_TEMP/core/examples/demo-3u" > "$RUNNER_TEMP/validation.json"
+          python -m evaluation.compare "$RUNNER_TEMP/core/examples/demo-3u" "$RUNNER_TEMP/core/examples/demo-3u" > "$RUNNER_TEMP/compare.json"
+      - name: Preserve smoke evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ma00-smoke
+          path: |
+            ${{ runner.temp }}/lint.json
+            ${{ runner.temp }}/discovery.json
+            ${{ runner.temp }}/validation.json
+            ${{ runner.temp }}/compare.json

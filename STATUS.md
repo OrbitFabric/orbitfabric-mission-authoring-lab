@@ -2,12 +2,14 @@
 
 Date: 2026-12-07
 
-**ACTIVE / MA-00 AUTHORIZED RESEARCH / NO PRODUCT IMPLEMENTATION**
+**ACTIVE / MA-00A PREPARATION / NO PRODUCT IMPLEMENTATION**
 
-The research charter and initial architecture hypotheses are accepted as the starting direction. No feasibility result, executable prototype, client interoperability or production contract has yet been established.
+- Core v1.4.0 pinned to 8037759580f251714b3d0ddd9b5ed7058e161d3c.
+- Experimental discovery, validation bridge and strict independent comparator implemented.
+- First synthetic engineering source pack and evaluator-only reference preserved separately in restricted Architecture Lab custody; not available in this public repository.
+- Pilot protocol: [MA-00A](experiments/MA-00A.md). Public smoke workflow tests only the existing demo, not the held-out fixture.
+- Real-Core qualification of the private oracle and blind A/B/C trials remain pending. No feasibility result or client interoperability claim.
 
-Current gate: [MA-00](experiments/MA-00.md). Next action: pin Core and construct the first blind synthetic fixture, evaluator and baseline. Stop for review of experiment results before M1.
-
-Current published Core reference: v1.4.0. Source inspection used commit 5196e128974510b4cbd3bcd89ea971ff2b68301b; the execution baseline must be independently pinned and recorded.
+Next: observe smoke execution, independently validate the private oracle, freeze source review and conduct isolated A/B/C trials. Stop at MA-00 review; no automatic M1 authorization.
 
 No change to the existing Studio visual, intelligence or main roadmap gates. License selection remains pending.
