@@ -1,0 +1,15 @@
+# MA-00A pilot operator protocol
+
+Operator only. Never include this document, the custody checkout, evaluator oracle, manifest, or comparative outputs in agent inputs.
+
+Use the same model, mode, interface, tool settings and requested deliverable for all three arms. Fresh temporary sessions outside the OrbitFabric project, no external search or repository connectors. If the interface does not allow enforceable tool isolation, record it as a limitation; do not claim a sandbox. Keep the sessions separate. Pilot run order A, B, C is a convenience choice, not randomized. Do not coach an arm or transfer output between arms.
+
+Prepare three ZIPs using the pinned Core checkout and restricted custody Git clone. Only upload the designated ZIP to its fresh chat. Use exactly the same message in each: "Read AUTHORING_TASK.md in the attached ZIP and execute it in full." The task file is identical in all arms. A receives human references and example, B/C receive the same references and example plus discovery JSON. C alone receives actual Core diagnostics after the first submission. This operationalizes the earlier comparative protocol as an incremental information-ablation pilot.
+
+Preserve each submitted ZIP unchanged before extraction. Extract only in an isolated operator-controlled staging location after verifying no absolute/traversal paths, links, duplicate entries or unbounded archive expansion; do not execute candidate content. Record submission SHA-256, timestamps, model identity, mode, transcript and available token counts. Keep authoring notes separate from Core verdicts.
+
+For A and B: after submission, validate and evaluate in a separate operator context; no feedback or repair. For C: run python -m prototype.validate on each safely extracted candidate. Return the resulting Core report only, not oracle/comparator results. Use the same feedback instruction each time: "Here is the deterministic validation report for your previous candidate. If changes are necessary, submit a complete revised workspace preserving engineering intent." At most three corrective iterations (four submissions total). Stop on VALIDATED or VALIDATED_WITH_WARNINGS, or exhausted budget; preserve all submissions. No human suggestions beyond the report. Record warning disposition and unresolved items rather than silently treating them as acceptance.
+
+Independent final evaluation: validate all final candidates with the same Core pin. For valid candidates, compare against the restricted oracle using python -m evaluation.compare EXPECTED CANDIDATE. For invalid candidates retain diagnostics and score source fidelity through manual review; do not coerce invalid input into a valid model. Adjudicate equivalence against source documents, separately record unsupported facts, omissions and contradictions. Do not report a model-validity PASS as an engineering correctness PASS.
+
+No model/provider comparison, generalized statistical claim, simulation or M1 promotion in this pilot. Record actual data only; unavailable metrics remain unavailable.
