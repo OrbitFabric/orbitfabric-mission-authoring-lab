@@ -10,7 +10,7 @@ Date: 2026-12-08
 - Local preparation: five unit tests PASS; three separate authoring kits generated at lab execution commit 698eab01b2702590823d46123db7e8507108145c.
 - First pilot: all three candidates passed Core and both scenario declarations with no diagnostics; all three matched 201/201 normalized reference leaves, no differences. No corrective iterations; no scenario execution. See [pilot result](experiments/ma00a/PILOT-01-RESULT.md).
 - Raw evidence in operator local custody, result summary based on operator-reported terminal evidence. Restricted reference and source pack remain private.
-- Next proposed checkpoint: more discriminating complete fixture, then incomplete and conflicting source cases. No automatic M1 authorization.
+- Pilot 02 authorized and fixture prepared in restricted custody; qualification and independent source review pending. [Protocol](experiments/ma00a/pilot02/PROTOCOL.md). No blind trials yet. No automatic M1 authorization.
 
 Limitations: n=1 per arm; context isolation not a tool sandbox; model configuration and performance metrics not fully recorded in dossier; strict comparator requires human adjudication for alternate representations; no comparative efficacy or runtime claims.
 
