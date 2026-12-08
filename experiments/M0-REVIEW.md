@@ -43,3 +43,7 @@ Proposed exit gate: version-bound contract artifact, reproducible consistency ch
 ## REGIA decision requested
 
 GO / HOLD / NO-GO for the bounded M1 investigation. M0 empirical pilot verdict PASS; research generalization and comparative superiority not established. No implementation stage begins before explicit decision.
+
+## Recorded REGIA decision — 2026-12-08
+
+M0 review accepted. GO for bounded M1 Authoring Contract investigation, with preparation of the formal mandate before implementation. Final M0 CI run 48120257139 completed SUCCESS on the exact dossier revision. M0 CLOSED / PASS. See the [M1 execution mandate](M1-EXECUTION-MANDATE.md); explicit implementation release pending. Historical recommendations above are retained as submitted for review. No M2 or product authorization.

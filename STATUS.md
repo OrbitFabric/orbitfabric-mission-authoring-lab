@@ -2,7 +2,7 @@
 
 Date: 2026-12-08
 
-**MA-00 PILOTS COMPLETE / PASS / REGIA M0 REVIEW OPEN / COMPARATIVE EFFICACY NOT ESTABLISHED / M1 NOT AUTHORIZED**
+**M0 CLOSED / PASS / REGIA REVIEW ACCEPTED / M1 MANDATE PREPARED / EXECUTION HOLD / COMPARATIVE EFFICACY NOT ESTABLISHED**
 
 - Core v1.4.0 pinned to 8037759580f251714b3d0ddd9b5ed7058e161d3c.
 - Experimental discovery, validation bridge and strict comparator implemented and qualified.
@@ -12,7 +12,8 @@ Date: 2026-12-08
 - [MA-00C Pilot 01](experiments/ma00c/pilot01/PILOT-01-RESULT.md): conflicting sources, three qualified negative controls, 36/36 initial points, three correct abstentions, 9/9 resolutions, 4404/4404 exact normalized matches. Potential scope overblocking in C did not persist. All six stage evidence seals and 63/63 YAML custody checks PASS.
 - Cumulative: twelve completed VALIDATED workspaces, 78/78 scenario declarations, 13815/13815 normalized leaves, zero corrective iterations, no runtime execution.
 - Contract Quality Feedback: Core #273; secondary insight, not an expanded mandate.
-- [M0 research review dossier](experiments/M0-REVIEW.md): recommendation for bounded M1 candidate contract investigation; decision pending. No automatic promotion.
+- [M0 research review dossier](experiments/M0-REVIEW.md): REGIA accepted M0 and approved preparation of bounded M1 investigation on 2026-12-08; [final M0 CI PASS](https://github.com/OrbitFabric/orbitfabric-mission-authoring-lab/actions/runs/48120257139).
+- [M1 execution mandate](experiments/M1-EXECUTION-MANDATE.md): prepared, explicit execution release pending. No automatic M2 promotion.
 
 Limitations: two synthetic fixtures, KESTREL-EO reused, n=1 per arm per condition, same-author sources/oracles, no comparative superiority or actual rejection-feedback cycle, no silent omission detection, no provider-general or runtime claims. Model configuration and performance metrics not fully recorded; context isolation not a tool sandbox; strict comparator not universal equivalence. Raw evidence in operator local custody; restricted fixtures and oracles remain private.
 
