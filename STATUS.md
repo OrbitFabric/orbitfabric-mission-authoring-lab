@@ -2,7 +2,7 @@
 
 Date: 2026-12-08
 
-**M0 CLOSED / PASS / REGIA REVIEW ACCEPTED / M1 MANDATE PREPARED / EXECUTION HOLD / COMPARATIVE EFFICACY NOT ESTABLISHED**
+**M0 CLOSED / PASS. M1 candidate submitted for REGIA review. M2 through M4 locked.**
 
 - Core v1.4.0 pinned to 8037759580f251714b3d0ddd9b5ed7058e161d3c.
 - Experimental discovery, validation bridge and strict comparator implemented and qualified.
@@ -13,7 +13,7 @@ Date: 2026-12-08
 - Cumulative: twelve completed VALIDATED workspaces, 78/78 scenario declarations, 13815/13815 normalized leaves, zero corrective iterations, no runtime execution.
 - Contract Quality Feedback: Core #273; secondary insight, not an expanded mandate.
 - [M0 research review dossier](experiments/M0-REVIEW.md): REGIA accepted M0 and approved preparation of bounded M1 investigation on 2026-12-08; [final M0 CI PASS](https://github.com/OrbitFabric/orbitfabric-mission-authoring-lab/actions/runs/48120257139).
-- [M1 execution mandate](experiments/M1-EXECUTION-MANDATE.md): prepared, explicit execution release pending. No automatic M2 promotion.
+- M1 authorized and executed on the dedicated review branch. See the [review dossier](m1/REVIEW.md) and [Draft PR #1](https://github.com/OrbitFabric/orbitfabric-mission-authoring-lab/pull/1) for the exact revision and final CI.
 
 Limitations: two synthetic fixtures, KESTREL-EO reused, n=1 per arm per condition, same-author sources/oracles, no comparative superiority or actual rejection-feedback cycle, no silent omission detection, no provider-general or runtime claims. Model configuration and performance metrics not fully recorded; context isolation not a tool sandbox; strict comparator not universal equivalence. Raw evidence in operator local custody; restricted fixtures and oracles remain private.
 

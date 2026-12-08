@@ -1,6 +1,6 @@
 # Research roadmap
 
-All stages are evidence-gated. M0 / MA-00 is CLOSED / PASS and REGIA review accepted. [M1 mandate](experiments/M1-EXECUTION-MANDATE.md) prepared; explicit execution release pending. M2 through M4 remain locked.
+All stages are evidence-gated. M0 / MA-00 is CLOSED / PASS and REGIA review accepted. [M1 contract and qualification dossier](m1/REVIEW.md) submitted for REGIA review. M2 through M4 remain locked.
 
 | Stage | Objective | Exit evidence |
 | --- | --- | --- |
