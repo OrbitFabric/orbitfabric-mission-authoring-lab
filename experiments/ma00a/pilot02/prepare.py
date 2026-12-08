@@ -9,7 +9,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from experiments.ma00a.prepare import CORE, REFERENCES, git_file
 from prototype.discovery import discover
 
-CUSTODY = "25fafc7ea17e8ae6a77700360101ede48f092a7b"
+CUSTODY = "b75e117dd3b1841d2ba9ef2a0e727e9758ff0995"
 PREFIX = "evidence/mission-authoring/ma00a-pilot-02/source-pack/"
 SOURCES = (
     "01-mission-operations.md",
