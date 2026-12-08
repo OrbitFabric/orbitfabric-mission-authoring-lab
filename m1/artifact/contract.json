@@ -37,7 +37,7 @@
       "m1/INVENTORY.md"
     ]
   },
-  "content_sha256": "5fc3e89763be8df91a32c51ef378a9e019f7ece58d4c8b7554b0582d587f08fc",
+  "content_sha256": "5e75af4558c1657089b8591cef1353348bc5f179a1a51a85176eaf45cfc7e02d",
   "core": {
     "commit": "8037759580f251714b3d0ddd9b5ed7058e161d3c",
     "installed_package_sha256": "4d3be31cd774fc4c9130361b38456fbcded70def79197cf6ac2238725c7e566c",
@@ -64,6 +64,16 @@
     "Engineering fidelity, runtime timing and human acceptance require independent evidence."
   ],
   "sections": {
+    "acceptance-reference.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "af144c3cebcd339b0f390e071c95a6f1c5d1ec07c00ef64f5d72c15082c8c98a",
+      "source": "m1/interfaces/acceptance-reference.schema.json"
+    },
+    "candidate.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "84b778115737c0b82f1b1e725108543fdbcc1e42106129a32e1868bfeeaecf5c",
+      "source": "m1/interfaces/candidate.schema.json"
+    },
     "core-references.json": {
       "authority": "GENERATED_FROM_CORE",
       "sha256": "f569c7ca7c7e93eec8d3f7e1d03849d7bbadca7880a72639f32e21bce838a5e2",
@@ -77,6 +87,16 @@
         "src/orbitfabric/lint/",
         "docs/reference/"
       ]
+    },
+    "dispositions.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "e1a951f88b12da7bfd661428358195fef00221ed7eb0dbf85a476596116abd6e",
+      "source": "m1/interfaces/dispositions.json"
+    },
+    "engineering-context.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "f5c99745807c7ec8736b841e93e2136db2e347db36d16ea12b60bed054e9351b",
+      "source": "m1/interfaces/engineering-context.schema.json"
     },
     "examples.json": {
       "authority": "GENERATED_FROM_CORE",
@@ -105,6 +125,11 @@
       "authority": "GENERATED_FROM_CORE",
       "sha256": "9692985f329eb760af8f473dd8be4bde02fc877fdf864bfca58ec74ef6728ef1",
       "source": "src/orbitfabric/model/scenario.py"
+    },
+    "validation-report.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "28d7eb2f84bc4097d21ce108e526d9fc699a9687bf925f54e995f7239443fb19",
+      "source": "m1/interfaces/validation-report.schema.json"
     }
   },
   "semantic_documents": [

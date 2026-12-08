@@ -1,0 +1,49 @@
+{
+  "authority": "LAB_POLICY",
+  "evidence_prefix": {
+    "AI_PROPOSED": "proposal:",
+    "CONTRACT_DEFAULT": "contract:",
+    "ENGINEER_CONFIRMED": "decision:",
+    "SOURCE_DECLARED": "source:",
+    "UNRESOLVED": "source:"
+  },
+  "issue_policy": {
+    "AUTHORING_BLOCKER": "An open material contradiction or missing required decision prevents static acceptance.",
+    "AUTHORIZED_RESOLUTION": "Retain the original issue with its sources, attach a decision ID and rationale, and close it.",
+    "DEFERRED_ENGINEERING_QUESTION": "Recorded for later engineering investigation. Its declared scope permits static review."
+  },
+  "meaning": {
+    "AI_PROPOSED": "Unapproved proposal with a rationale reference.",
+    "CONTRACT_DEFAULT": "Value attributed to an exact contract and schema or factory-default pointer.",
+    "ENGINEER_CONFIRMED": "Value explicitly confirmed by a referenced authorized engineering decision.",
+    "SOURCE_DECLARED": "Value attributed to the located source. Recording a claim does not verify its truth.",
+    "UNRESOLVED": "A missing fact or conflict recorded with its sources. No value selected."
+  },
+  "transitions": {
+    "AI_PROPOSED": [
+      "UNRESOLVED",
+      "AI_PROPOSED",
+      "ENGINEER_CONFIRMED"
+    ],
+    "CONTRACT_DEFAULT": [
+      "UNRESOLVED",
+      "AI_PROPOSED",
+      "SOURCE_DECLARED",
+      "ENGINEER_CONFIRMED"
+    ],
+    "ENGINEER_CONFIRMED": [
+      "UNRESOLVED",
+      "ENGINEER_CONFIRMED"
+    ],
+    "SOURCE_DECLARED": [
+      "UNRESOLVED",
+      "AI_PROPOSED",
+      "ENGINEER_CONFIRMED"
+    ],
+    "UNRESOLVED": [
+      "AI_PROPOSED",
+      "SOURCE_DECLARED",
+      "ENGINEER_CONFIRMED"
+    ]
+  }
+}
