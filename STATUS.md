@@ -1,18 +1,17 @@
 # Research status
 
-Date: 2026-12-07
+Date: 2026-12-08
 
-**ACTIVE / MA-00A PREPARATION QUALIFIED / BLIND TRIALS NOT RUN / NO PRODUCT IMPLEMENTATION**
+**ACTIVE / MA-00A PILOT 01 PASS / COMPARATIVE EFFICACY NOT ESTABLISHED / NO PRODUCT IMPLEMENTATION**
 
 - Core v1.4.0 pinned to 8037759580f251714b3d0ddd9b5ed7058e161d3c.
 - Experimental discovery, validation bridge and strict independent comparator implemented.
-- Public smoke at lab commit 4ff01bf055e719d47beaabd90dc93f75271b7d26: [PASS](https://github.com/OrbitFabric/orbitfabric-mission-authoring-lab/actions/runs/47843140089), including four comparator unit tests, real Core demo lint/scenario declaration, discovery, bridge validation and self-comparison.
-- First synthetic engineering source pack and evaluator-only reference preserved separately in restricted Architecture Lab custody; not available in this public repository.
-- Restricted CI: PASS for reference structural load, lint without warnings, both scenario declarations, self-comparison, valid-but-wrong threshold control and invalid scenario command reference control. Details and custody evidence in private governance issue #228. No scenario execution or native runtime result claimed.
-- Pilot protocol: [MA-00A](experiments/MA-00A.md). No independent AI authoring trial or comparative benefit result yet.
+- Public preparation smoke: [PASS](https://github.com/OrbitFabric/orbitfabric-mission-authoring-lab/actions/runs/47843140089); private oracle qualification and two negative controls PASS.
+- Local preparation: five unit tests PASS; three separate authoring kits generated at lab execution commit 698eab01b2702590823d46123db7e8507108145c.
+- First pilot: all three candidates passed Core and both scenario declarations with no diagnostics; all three matched 201/201 normalized reference leaves, no differences. No corrective iterations; no scenario execution. See [pilot result](experiments/ma00a/PILOT-01-RESULT.md).
+- Raw evidence in operator local custody, result summary based on operator-reported terminal evidence. Restricted reference and source pack remain private.
+- Next proposed checkpoint: more discriminating complete fixture, then incomplete and conflicting source cases. No automatic M1 authorization.
 
-Next: freeze independent source review, prepare isolated A/B/C authoring environments and execute the blind trials with the prescribed budgets. No oracle access by authoring agents. Stop at MA-00 review; no automatic M1 authorization.
-
-Limitations: strict comparison requires human source adjudication for legitimate alternate representations; pilot bridge assumes immutable isolated inputs and is not a production sandbox. Dependency resolution is recorded in CI, not a fully locked environment.
+Limitations: n=1 per arm; context isolation not a tool sandbox; model configuration and performance metrics not fully recorded in dossier; strict comparator requires human adjudication for alternate representations; no comparative efficacy or runtime claims.
 
 No change to the existing Studio visual, intelligence or main roadmap gates. License selection remains pending.
