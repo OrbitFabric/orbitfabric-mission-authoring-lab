@@ -1,0 +1,1954 @@
+{
+  "$defs": {
+    "AllowedValues": {
+      "additionalProperties": false,
+      "properties": {
+        "allowed_values": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Values",
+          "type": "array"
+        }
+      },
+      "required": [
+        "allowed_values"
+      ],
+      "title": "AllowedValues",
+      "type": "object"
+    },
+    "AutonomousActionContract": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "dispatches": {
+          "$ref": "#/$defs/AutonomousActionDispatch"
+        },
+        "expected_effects": {
+          "additionalProperties": true,
+          "title": "Expected Effects",
+          "type": "object"
+        },
+        "expected_events": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Expected Events",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "trigger": {
+          "$ref": "#/$defs/AutonomousActionTrigger"
+        }
+      },
+      "required": [
+        "id",
+        "trigger",
+        "dispatches"
+      ],
+      "title": "AutonomousActionContract",
+      "type": "object"
+    },
+    "AutonomousActionDispatch": {
+      "additionalProperties": false,
+      "properties": {
+        "command": {
+          "title": "Command",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "command",
+        "source"
+      ],
+      "title": "AutonomousActionDispatch",
+      "type": "object"
+    },
+    "AutonomousActionTrigger": {
+      "additionalProperties": false,
+      "properties": {
+        "event": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event"
+        },
+        "fault": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fault"
+        },
+        "mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mode"
+        },
+        "telemetry": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Telemetry"
+        }
+      },
+      "title": "AutonomousActionTrigger",
+      "type": "object"
+    },
+    "Command": {
+      "additionalProperties": false,
+      "properties": {
+        "allowed_modes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Modes",
+          "type": "array"
+        },
+        "arguments": {
+          "items": {
+            "$ref": "#/$defs/CommandArgument"
+          },
+          "title": "Arguments",
+          "type": "array"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "emits": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Emits",
+          "type": "array"
+        },
+        "expected_effects": {
+          "additionalProperties": true,
+          "title": "Expected Effects",
+          "type": "object"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "preconditions": {
+          "anyOf": [
+            {
+              "items": {},
+              "type": "array"
+            },
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Preconditions"
+        },
+        "requires_ack": {
+          "title": "Requires Ack",
+          "type": "boolean"
+        },
+        "risk": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "title": "Risk",
+          "type": "string"
+        },
+        "target": {
+          "title": "Target",
+          "type": "string"
+        },
+        "timeout_ms": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Timeout Ms"
+        }
+      },
+      "required": [
+        "id",
+        "target",
+        "description",
+        "arguments",
+        "allowed_modes",
+        "requires_ack",
+        "risk"
+      ],
+      "title": "Command",
+      "type": "object"
+    },
+    "CommandArgument": {
+      "additionalProperties": false,
+      "properties": {
+        "default": {
+          "anyOf": [
+            {},
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Default"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "enum": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Enum"
+        },
+        "max": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max"
+        },
+        "min": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Min"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "bool",
+            "uint8",
+            "uint16",
+            "uint32",
+            "int8",
+            "int16",
+            "int32",
+            "float32",
+            "float64",
+            "enum",
+            "string"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "type"
+      ],
+      "title": "CommandArgument",
+      "type": "object"
+    },
+    "CommandSource": {
+      "additionalProperties": false,
+      "properties": {
+        "contact_profile": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contact Profile"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "requires_contact": {
+          "default": false,
+          "title": "Requires Contact",
+          "type": "boolean"
+        },
+        "type": {
+          "enum": [
+            "ground",
+            "onboard",
+            "autonomous"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ],
+      "title": "CommandSource",
+      "type": "object"
+    },
+    "CommandabilityContracts": {
+      "additionalProperties": false,
+      "properties": {
+        "autonomous_actions": {
+          "items": {
+            "$ref": "#/$defs/AutonomousActionContract"
+          },
+          "title": "Autonomous Actions",
+          "type": "array"
+        },
+        "recovery_intents": {
+          "items": {
+            "$ref": "#/$defs/RecoveryIntent"
+          },
+          "title": "Recovery Intents",
+          "type": "array"
+        },
+        "rules": {
+          "items": {
+            "$ref": "#/$defs/CommandabilityRule"
+          },
+          "title": "Rules",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/CommandSource"
+          },
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "title": "CommandabilityContracts",
+      "type": "object"
+    },
+    "CommandabilityRule": {
+      "additionalProperties": false,
+      "properties": {
+        "allowed_modes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Modes",
+          "type": "array"
+        },
+        "command": {
+          "title": "Command",
+          "type": "string"
+        },
+        "confirmation": {
+          "anyOf": [
+            {
+              "enum": [
+                "none",
+                "hinted",
+                "required"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confirmation"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "expected_effects": {
+          "additionalProperties": true,
+          "title": "Expected Effects",
+          "type": "object"
+        },
+        "expected_events": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Expected Events",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "timeout_ms": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Timeout Ms"
+        }
+      },
+      "required": [
+        "id",
+        "command"
+      ],
+      "title": "CommandabilityRule",
+      "type": "object"
+    },
+    "ContactContracts": {
+      "additionalProperties": false,
+      "properties": {
+        "contact_profiles": {
+          "items": {
+            "$ref": "#/$defs/ContactProfile"
+          },
+          "title": "Contact Profiles",
+          "type": "array"
+        },
+        "contact_windows": {
+          "items": {
+            "$ref": "#/$defs/ContactWindow"
+          },
+          "title": "Contact Windows",
+          "type": "array"
+        },
+        "downlink_flows": {
+          "items": {
+            "$ref": "#/$defs/DownlinkFlowContract"
+          },
+          "title": "Downlink Flows",
+          "type": "array"
+        },
+        "link_profiles": {
+          "items": {
+            "$ref": "#/$defs/LinkProfile"
+          },
+          "title": "Link Profiles",
+          "type": "array"
+        }
+      },
+      "title": "ContactContracts",
+      "type": "object"
+    },
+    "ContactProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "target": {
+          "title": "Target",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "target"
+      ],
+      "title": "ContactProfile",
+      "type": "object"
+    },
+    "ContactWindow": {
+      "additionalProperties": false,
+      "properties": {
+        "assumed_capacity_bytes": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Assumed Capacity Bytes"
+        },
+        "contact_profile": {
+          "title": "Contact Profile",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "duration_seconds": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Seconds",
+          "type": "integer"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "link_profile": {
+          "title": "Link Profile",
+          "type": "string"
+        },
+        "start": {
+          "title": "Start",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "contact_profile",
+        "link_profile",
+        "start",
+        "duration_seconds"
+      ],
+      "title": "ContactWindow",
+      "type": "object"
+    },
+    "DataProductContract": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "downlink": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/DataProductDownlinkIntent"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "estimated_size_bytes": {
+          "exclusiveMinimum": 0,
+          "title": "Estimated Size Bytes",
+          "type": "integer"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "payload": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Payload"
+        },
+        "priority": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "title": "Priority",
+          "type": "string"
+        },
+        "producer": {
+          "title": "Producer",
+          "type": "string"
+        },
+        "producer_type": {
+          "enum": [
+            "payload",
+            "subsystem"
+          ],
+          "title": "Producer Type",
+          "type": "string"
+        },
+        "storage": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/DataProductStorageIntent"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "type": {
+          "enum": [
+            "histogram",
+            "image",
+            "sample_batch",
+            "capture_window",
+            "diagnostic_dump",
+            "compressed_product",
+            "generic"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "producer",
+        "producer_type",
+        "type",
+        "estimated_size_bytes",
+        "priority"
+      ],
+      "title": "DataProductContract",
+      "type": "object"
+    },
+    "DataProductDownlinkIntent": {
+      "additionalProperties": false,
+      "properties": {
+        "policy": {
+          "anyOf": [
+            {
+              "enum": [
+                "none",
+                "next_available_contact",
+                "priority_based",
+                "deferred",
+                "manual"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Policy"
+        }
+      },
+      "title": "DataProductDownlinkIntent",
+      "type": "object"
+    },
+    "DataProductStorageIntent": {
+      "additionalProperties": false,
+      "properties": {
+        "class": {
+          "enum": [
+            "science",
+            "diagnostic",
+            "housekeeping",
+            "engineering"
+          ],
+          "title": "Class",
+          "type": "string"
+        },
+        "overflow_policy": {
+          "anyOf": [
+            {
+              "enum": [
+                "drop_oldest",
+                "drop_newest",
+                "reject_new",
+                "overwrite",
+                "none"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Overflow Policy"
+        },
+        "retention": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retention"
+        }
+      },
+      "required": [
+        "class"
+      ],
+      "title": "DataProductStorageIntent",
+      "type": "object"
+    },
+    "DownlinkFlowContract": {
+      "additionalProperties": false,
+      "properties": {
+        "contact_profile": {
+          "title": "Contact Profile",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "eligible_data_products": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Eligible Data Products",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "link_profile": {
+          "title": "Link Profile",
+          "type": "string"
+        },
+        "queue_policy": {
+          "enum": [
+            "priority_then_age",
+            "oldest_first",
+            "manual_selection",
+            "critical_first"
+          ],
+          "title": "Queue Policy",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "contact_profile",
+        "link_profile",
+        "queue_policy"
+      ],
+      "title": "DownlinkFlowContract",
+      "type": "object"
+    },
+    "Event": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "downlink_priority": {
+          "anyOf": [
+            {
+              "enum": [
+                "low",
+                "medium",
+                "high",
+                "critical"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Downlink Priority"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "persistence": {
+          "anyOf": [
+            {
+              "enum": [
+                "none",
+                "store",
+                "downlink_only",
+                "store_and_downlink"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Persistence"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "error",
+            "critical"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "severity",
+        "description"
+      ],
+      "title": "Event",
+      "type": "object"
+    },
+    "Fault": {
+      "additionalProperties": false,
+      "properties": {
+        "condition": {
+          "$ref": "#/$defs/FaultCondition"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "emits": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Emits",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "recovery": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FaultRecovery"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "error",
+            "critical"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source",
+        "severity",
+        "description",
+        "condition",
+        "emits"
+      ],
+      "title": "Fault",
+      "type": "object"
+    },
+    "FaultCondition": {
+      "additionalProperties": false,
+      "properties": {
+        "debounce_samples": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Debounce Samples"
+        },
+        "event": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event"
+        },
+        "occurrences": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Occurrences"
+        },
+        "operator": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Operator"
+        },
+        "telemetry": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Telemetry"
+        },
+        "value": {
+          "anyOf": [
+            {},
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "window_s": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Window S"
+        }
+      },
+      "title": "FaultCondition",
+      "type": "object"
+    },
+    "FaultRecovery": {
+      "additionalProperties": false,
+      "properties": {
+        "auto_commands": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Auto Commands",
+          "type": "array"
+        },
+        "mode_transition": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mode Transition"
+        }
+      },
+      "title": "FaultRecovery",
+      "type": "object"
+    },
+    "LinkProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "assumed_rate_bps": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Assumed Rate Bps"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "direction": {
+          "const": "downlink",
+          "title": "Direction",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "direction"
+      ],
+      "title": "LinkProfile",
+      "type": "object"
+    },
+    "Mode": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "initial": {
+          "default": false,
+          "title": "Initial",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "description"
+      ],
+      "title": "Mode",
+      "type": "object"
+    },
+    "ModeTransition": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "from": {
+          "title": "From",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "to": {
+          "title": "To",
+          "type": "string"
+        }
+      },
+      "required": [
+        "from",
+        "to",
+        "reason"
+      ],
+      "title": "ModeTransition",
+      "type": "object"
+    },
+    "Packet": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "max_payload_bytes": {
+          "title": "Max Payload Bytes",
+          "type": "integer"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "period": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Period"
+        },
+        "telemetry": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Telemetry",
+          "type": "array"
+        },
+        "type": {
+          "enum": [
+            "json",
+            "binary_compact",
+            "ccsds_like"
+          ],
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "type",
+        "max_payload_bytes",
+        "telemetry"
+      ],
+      "title": "Packet",
+      "type": "object"
+    },
+    "PayloadCommandRefs": {
+      "additionalProperties": false,
+      "properties": {
+        "accepted": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Accepted",
+          "type": "array"
+        }
+      },
+      "title": "PayloadCommandRefs",
+      "type": "object"
+    },
+    "PayloadContract": {
+      "additionalProperties": false,
+      "properties": {
+        "commands": {
+          "$ref": "#/$defs/PayloadCommandRefs"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "events": {
+          "$ref": "#/$defs/PayloadEventRefs"
+        },
+        "faults": {
+          "$ref": "#/$defs/PayloadFaultRefs"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "lifecycle": {
+          "$ref": "#/$defs/PayloadLifecycle"
+        },
+        "profile": {
+          "enum": [
+            "iod",
+            "mission_specific"
+          ],
+          "title": "Profile",
+          "type": "string"
+        },
+        "subsystem": {
+          "title": "Subsystem",
+          "type": "string"
+        },
+        "telemetry": {
+          "$ref": "#/$defs/PayloadTelemetryRefs"
+        }
+      },
+      "required": [
+        "id",
+        "subsystem",
+        "profile",
+        "lifecycle"
+      ],
+      "title": "PayloadContract",
+      "type": "object"
+    },
+    "PayloadEventRefs": {
+      "additionalProperties": false,
+      "properties": {
+        "generated": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Generated",
+          "type": "array"
+        }
+      },
+      "title": "PayloadEventRefs",
+      "type": "object"
+    },
+    "PayloadFaultRefs": {
+      "additionalProperties": false,
+      "properties": {
+        "possible": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Possible",
+          "type": "array"
+        }
+      },
+      "title": "PayloadFaultRefs",
+      "type": "object"
+    },
+    "PayloadLifecycle": {
+      "additionalProperties": false,
+      "properties": {
+        "initial_state": {
+          "title": "Initial State",
+          "type": "string"
+        },
+        "states": {
+          "items": {
+            "type": "string"
+          },
+          "title": "States",
+          "type": "array"
+        }
+      },
+      "required": [
+        "initial_state",
+        "states"
+      ],
+      "title": "PayloadLifecycle",
+      "type": "object"
+    },
+    "PayloadTelemetryRefs": {
+      "additionalProperties": false,
+      "properties": {
+        "produced": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Produced",
+          "type": "array"
+        }
+      },
+      "title": "PayloadTelemetryRefs",
+      "type": "object"
+    },
+    "Policies": {
+      "additionalProperties": false,
+      "properties": {
+        "command_risk": {
+          "$ref": "#/$defs/AllowedValues"
+        },
+        "downlink_priority": {
+          "$ref": "#/$defs/AllowedValues"
+        },
+        "event_severity": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AllowedValues"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "persistence": {
+          "$ref": "#/$defs/AllowedValues"
+        },
+        "telemetry_criticality": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/AllowedValues"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "persistence",
+        "downlink_priority",
+        "command_risk"
+      ],
+      "title": "Policies",
+      "type": "object"
+    },
+    "QualityPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "default": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Default"
+        },
+        "required": {
+          "default": false,
+          "title": "Required",
+          "type": "boolean"
+        }
+      },
+      "title": "QualityPolicy",
+      "type": "object"
+    },
+    "RecoveryIntent": {
+      "additionalProperties": false,
+      "properties": {
+        "commands": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Commands",
+          "type": "array"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "event": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event"
+        },
+        "expected_effects": {
+          "additionalProperties": true,
+          "title": "Expected Effects",
+          "type": "object"
+        },
+        "expected_events": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Expected Events",
+          "type": "array"
+        },
+        "fault": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fault"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "target_mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Mode"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "RecoveryIntent",
+      "type": "object"
+    },
+    "Spacecraft": {
+      "additionalProperties": false,
+      "properties": {
+        "class": {
+          "title": "Class",
+          "type": "string"
+        },
+        "form_factor": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Form Factor"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "mission_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mission Type"
+        },
+        "model_version": {
+          "title": "Model Version",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "class",
+        "model_version"
+      ],
+      "title": "Spacecraft",
+      "type": "object"
+    },
+    "Subsystem": {
+      "additionalProperties": false,
+      "properties": {
+        "criticality": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "title": "Criticality",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "type",
+        "criticality"
+      ],
+      "title": "Subsystem",
+      "type": "object"
+    },
+    "TelemetryItem": {
+      "additionalProperties": false,
+      "properties": {
+        "criticality": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "title": "Criticality",
+          "type": "string"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "downlink_priority": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "title": "Downlink Priority",
+          "type": "string"
+        },
+        "enum": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Enum"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "limits": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TelemetryLimits"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "persistence": {
+          "enum": [
+            "none",
+            "store",
+            "downlink_only",
+            "store_and_downlink"
+          ],
+          "title": "Persistence",
+          "type": "string"
+        },
+        "quality": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/QualityPolicy"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "sampling": {
+          "title": "Sampling",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "bool",
+            "uint8",
+            "uint16",
+            "uint32",
+            "int8",
+            "int16",
+            "int32",
+            "float32",
+            "float64",
+            "enum",
+            "string"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "type",
+        "unit",
+        "source",
+        "sampling",
+        "criticality",
+        "persistence",
+        "downlink_priority"
+      ],
+      "title": "TelemetryItem",
+      "type": "object"
+    },
+    "TelemetryLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "critical_high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Critical High"
+        },
+        "critical_low": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Critical Low"
+        },
+        "warning_high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Warning High"
+        },
+        "warning_low": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Warning Low"
+        }
+      },
+      "title": "TelemetryLimits",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "commandability": {
+      "$ref": "#/$defs/CommandabilityContracts"
+    },
+    "commands": {
+      "items": {
+        "$ref": "#/$defs/Command"
+      },
+      "title": "Commands",
+      "type": "array"
+    },
+    "contacts": {
+      "$ref": "#/$defs/ContactContracts"
+    },
+    "data_products": {
+      "items": {
+        "$ref": "#/$defs/DataProductContract"
+      },
+      "title": "Data Products",
+      "type": "array"
+    },
+    "events": {
+      "items": {
+        "$ref": "#/$defs/Event"
+      },
+      "title": "Events",
+      "type": "array"
+    },
+    "faults": {
+      "items": {
+        "$ref": "#/$defs/Fault"
+      },
+      "title": "Faults",
+      "type": "array"
+    },
+    "mode_transitions": {
+      "items": {
+        "$ref": "#/$defs/ModeTransition"
+      },
+      "title": "Mode Transitions",
+      "type": "array"
+    },
+    "modes": {
+      "additionalProperties": {
+        "$ref": "#/$defs/Mode"
+      },
+      "title": "Modes",
+      "type": "object"
+    },
+    "packets": {
+      "items": {
+        "$ref": "#/$defs/Packet"
+      },
+      "title": "Packets",
+      "type": "array"
+    },
+    "payloads": {
+      "items": {
+        "$ref": "#/$defs/PayloadContract"
+      },
+      "title": "Payloads",
+      "type": "array"
+    },
+    "policies": {
+      "$ref": "#/$defs/Policies"
+    },
+    "spacecraft": {
+      "$ref": "#/$defs/Spacecraft"
+    },
+    "subsystems": {
+      "items": {
+        "$ref": "#/$defs/Subsystem"
+      },
+      "title": "Subsystems",
+      "type": "array"
+    },
+    "telemetry": {
+      "items": {
+        "$ref": "#/$defs/TelemetryItem"
+      },
+      "title": "Telemetry",
+      "type": "array"
+    }
+  },
+  "required": [
+    "spacecraft",
+    "subsystems",
+    "modes",
+    "mode_transitions",
+    "telemetry",
+    "commands",
+    "events",
+    "faults",
+    "packets",
+    "policies"
+  ],
+  "title": "MissionModel",
+  "type": "object"
+}

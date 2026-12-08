@@ -1,0 +1,59 @@
+{
+  "mission": {
+    "AutonomousActionContract.expected_effects": {},
+    "AutonomousActionContract.expected_events": [],
+    "Command.emits": [],
+    "Command.expected_effects": {},
+    "CommandabilityContracts.autonomous_actions": [],
+    "CommandabilityContracts.recovery_intents": [],
+    "CommandabilityContracts.rules": [],
+    "CommandabilityContracts.sources": [],
+    "CommandabilityRule.allowed_modes": [],
+    "CommandabilityRule.expected_effects": {},
+    "CommandabilityRule.expected_events": [],
+    "CommandabilityRule.sources": [],
+    "ContactContracts.contact_profiles": [],
+    "ContactContracts.contact_windows": [],
+    "ContactContracts.downlink_flows": [],
+    "ContactContracts.link_profiles": [],
+    "DownlinkFlowContract.eligible_data_products": [],
+    "FaultRecovery.auto_commands": [],
+    "MissionModel.commandability": {
+      "autonomous_actions": [],
+      "recovery_intents": [],
+      "rules": [],
+      "sources": []
+    },
+    "MissionModel.contacts": {
+      "contact_profiles": [],
+      "contact_windows": [],
+      "downlink_flows": [],
+      "link_profiles": []
+    },
+    "MissionModel.data_products": [],
+    "MissionModel.payloads": [],
+    "PayloadCommandRefs.accepted": [],
+    "PayloadContract.commands": {
+      "accepted": []
+    },
+    "PayloadContract.events": {
+      "generated": []
+    },
+    "PayloadContract.faults": {
+      "possible": []
+    },
+    "PayloadContract.telemetry": {
+      "produced": []
+    },
+    "PayloadEventRefs.generated": [],
+    "PayloadFaultRefs.possible": [],
+    "PayloadTelemetryRefs.produced": [],
+    "RecoveryIntent.commands": [],
+    "RecoveryIntent.expected_effects": {},
+    "RecoveryIntent.expected_events": []
+  },
+  "scenario": {
+    "ScenarioInitialState.telemetry": {},
+    "ScenarioStep.args": {}
+  }
+}

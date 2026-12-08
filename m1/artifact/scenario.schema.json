@@ -1,0 +1,247 @@
+{
+  "$defs": {
+    "ScenarioExpectedCommand": {
+      "additionalProperties": false,
+      "properties": {
+        "dispatch": {
+          "default": "GROUND",
+          "enum": [
+            "GROUND",
+            "AUTO"
+          ],
+          "title": "Dispatch",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "ScenarioExpectedCommand",
+      "type": "object"
+    },
+    "ScenarioInitialState": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "title": "Mode",
+          "type": "string"
+        },
+        "telemetry": {
+          "additionalProperties": true,
+          "title": "Telemetry",
+          "type": "object"
+        }
+      },
+      "required": [
+        "mode"
+      ],
+      "title": "ScenarioInitialState",
+      "type": "object"
+    },
+    "ScenarioInject": {
+      "additionalProperties": false,
+      "properties": {
+        "telemetry": {
+          "title": "Telemetry",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value"
+        }
+      },
+      "required": [
+        "telemetry",
+        "value"
+      ],
+      "title": "ScenarioInject",
+      "type": "object"
+    },
+    "ScenarioMetadata": {
+      "additionalProperties": false,
+      "properties": {
+        "description": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Description"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "title": "ScenarioMetadata",
+      "type": "object"
+    },
+    "ScenarioMissionRef": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "format": "path",
+          "title": "Path",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "ScenarioMissionRef",
+      "type": "object"
+    },
+    "ScenarioStep": {
+      "additionalProperties": false,
+      "properties": {
+        "args": {
+          "additionalProperties": true,
+          "title": "Args",
+          "type": "object"
+        },
+        "command": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Command"
+        },
+        "expect": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expect"
+        },
+        "expect_command": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScenarioExpectedCommand"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "expect_event": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expect Event"
+        },
+        "expect_mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expect Mode"
+        },
+        "expect_telemetry": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expect Telemetry"
+        },
+        "inject": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScenarioInject"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "t": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "T"
+        }
+      },
+      "required": [
+        "t"
+      ],
+      "title": "ScenarioStep",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "initial_state": {
+      "$ref": "#/$defs/ScenarioInitialState"
+    },
+    "mission": {
+      "$ref": "#/$defs/ScenarioMissionRef"
+    },
+    "scenario": {
+      "$ref": "#/$defs/ScenarioMetadata"
+    },
+    "steps": {
+      "items": {
+        "$ref": "#/$defs/ScenarioStep"
+      },
+      "title": "Steps",
+      "type": "array"
+    }
+  },
+  "required": [
+    "scenario",
+    "mission",
+    "initial_state",
+    "steps"
+  ],
+  "title": "ScenarioModel",
+  "type": "object"
+}

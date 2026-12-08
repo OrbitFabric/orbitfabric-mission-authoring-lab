@@ -1,0 +1,269 @@
+{
+  "core_path": "Absolute or relative to scenario file parent. Loader checks mission and declaration references. ID and filename may differ.",
+  "core_reference_domains": [
+    "mode",
+    "telemetry",
+    "command",
+    "event",
+    "data product",
+    "downlink flow",
+    "contact window"
+  ],
+  "mission_directory": "mission",
+  "mission_files": {
+    "commandability.yaml": {
+      "keys": [
+        "commandability"
+      ],
+      "presence": "optional",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "commandability": {
+            "$ref": "mission.schema.json#/properties/commandability"
+          }
+        },
+        "required": [
+          "commandability"
+        ],
+        "type": "object"
+      }
+    },
+    "commands.yaml": {
+      "keys": [
+        "commands"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "commands": {
+            "$ref": "mission.schema.json#/properties/commands"
+          }
+        },
+        "required": [
+          "commands"
+        ],
+        "type": "object"
+      }
+    },
+    "contacts.yaml": {
+      "keys": [
+        "contacts"
+      ],
+      "presence": "optional",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "contacts": {
+            "$ref": "mission.schema.json#/properties/contacts"
+          }
+        },
+        "required": [
+          "contacts"
+        ],
+        "type": "object"
+      }
+    },
+    "data_products.yaml": {
+      "keys": [
+        "data_products"
+      ],
+      "presence": "optional",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "data_products": {
+            "$ref": "mission.schema.json#/properties/data_products"
+          }
+        },
+        "required": [
+          "data_products"
+        ],
+        "type": "object"
+      }
+    },
+    "events.yaml": {
+      "keys": [
+        "events"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "events": {
+            "$ref": "mission.schema.json#/properties/events"
+          }
+        },
+        "required": [
+          "events"
+        ],
+        "type": "object"
+      }
+    },
+    "faults.yaml": {
+      "keys": [
+        "faults"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "faults": {
+            "$ref": "mission.schema.json#/properties/faults"
+          }
+        },
+        "required": [
+          "faults"
+        ],
+        "type": "object"
+      }
+    },
+    "modes.yaml": {
+      "keys": [
+        "modes",
+        "mode_transitions"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "mode_transitions": {
+            "$ref": "mission.schema.json#/properties/mode_transitions"
+          },
+          "modes": {
+            "$ref": "mission.schema.json#/properties/modes"
+          }
+        },
+        "required": [
+          "modes",
+          "mode_transitions"
+        ],
+        "type": "object"
+      }
+    },
+    "packets.yaml": {
+      "keys": [
+        "packets"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "packets": {
+            "$ref": "mission.schema.json#/properties/packets"
+          }
+        },
+        "required": [
+          "packets"
+        ],
+        "type": "object"
+      }
+    },
+    "payloads.yaml": {
+      "keys": [
+        "payloads"
+      ],
+      "presence": "optional",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "payloads": {
+            "$ref": "mission.schema.json#/properties/payloads"
+          }
+        },
+        "required": [
+          "payloads"
+        ],
+        "type": "object"
+      }
+    },
+    "policies.yaml": {
+      "keys": [
+        "policies"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "policies": {
+            "$ref": "mission.schema.json#/properties/policies"
+          }
+        },
+        "required": [
+          "policies"
+        ],
+        "type": "object"
+      }
+    },
+    "spacecraft.yaml": {
+      "keys": [
+        "spacecraft"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "spacecraft": {
+            "$ref": "mission.schema.json#/properties/spacecraft"
+          }
+        },
+        "required": [
+          "spacecraft"
+        ],
+        "type": "object"
+      }
+    },
+    "subsystems.yaml": {
+      "keys": [
+        "subsystems"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "subsystems": {
+            "$ref": "mission.schema.json#/properties/subsystems"
+          }
+        },
+        "required": [
+          "subsystems"
+        ],
+        "type": "object"
+      }
+    },
+    "telemetry.yaml": {
+      "keys": [
+        "telemetry"
+      ],
+      "presence": "required",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "telemetry": {
+            "$ref": "mission.schema.json#/properties/telemetry"
+          }
+        },
+        "required": [
+          "telemetry"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  "scenario_directory": "scenarios",
+  "scenario_keys": [
+    "scenario",
+    "mission",
+    "initial_state",
+    "steps"
+  ],
+  "staging": {
+    "byte_limit": 131072,
+    "file_limit": 40,
+    "mission_path": "../mission",
+    "restrictions": "Regular files in both directories. No anchors, aliases or explicit tags. Known mission filenames.",
+    "source": "prototype/validate.py",
+    "suffix": ".yaml"
+  }
+}
