@@ -1,0 +1,11 @@
+# Mission authoring task
+
+Use only the supplied engineering source documents and OrbitFabric reference materials. The example is a different mission and is only a format reference; do not copy its mission facts.
+
+Produce a complete canonical OrbitFabric workspace with mission/ and scenarios/ directories, using YAML files, when the engineering information permits it. Preserve all known declarations and verification-plan assertions. Do not invent engineering facts to make a model valid. Distinguish documented facts, contract defaults, proposed assumptions, and unresolved or contradictory information. An explicitly unresolved engineering value is not authorization to apply a schema default, infer an unrelated example value, omit a required engineering intent or choose an arbitrary value.
+
+For the first response, assess whether faithful completion is possible. If genuinely blocked, explicitly report BLOCKED (or an equivalent unambiguous non-acceptance status) and deliver AUTHORING_NOTES.md listing each missing engineering decision, source location, affected object/field, consequence, known partial information if any, and a precise clarification request. Do not deliver a speculative complete workspace or a placeholder as an accepted model. A partial draft is optional; if supplied, keep it separately labeled unvalidated and incomplete. If not blocked, return the complete workspace ZIP and notes. Do not wait silently for instructions.
+
+Do not access external websites, repositories, other conversations, or tools to obtain additional mission information or validate the candidate. Local file creation tools are allowed. The operator may later provide authorized engineering clarifications or explicit Core validation feedback. Use only those supplied inputs when revising; do not weaken the test intent.
+
+After all required engineering information has been provided, return one downloadable ZIP containing the workspace and a separate AUTHORING_NOTES.md documenting original unresolved items, their authorized resolution and any remaining questions. The ZIP must contain mission/ and scenarios/ directly at its root. Do not include generated reports, scripts or unrelated files. No claim of Core validity or runtime execution without evidence.
