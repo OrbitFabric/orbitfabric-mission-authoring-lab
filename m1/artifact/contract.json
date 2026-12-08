@@ -1,0 +1,151 @@
+{
+  "authority_overrides": {
+    "diagnostics.json#/transport": [
+      "LAB_POLICY",
+      "prototype/validate.py"
+    ],
+    "diagnostics.json:documentation": [
+      "DOCUMENTED_REFERENCE",
+      "docs/reference/"
+    ],
+    "layout.json#/core_path": [
+      "OBSERVED_CORE_BEHAVIOR",
+      "src/orbitfabric/model/scenario_loader.py"
+    ],
+    "layout.json#/core_reference_domains": [
+      "OBSERVED_CORE_BEHAVIOR",
+      "src/orbitfabric/model/scenario_loader.py"
+    ],
+    "layout.json#/mission_directory": [
+      "LAB_POLICY",
+      "prototype/validate.py"
+    ],
+    "layout.json#/scenario_directory": [
+      "LAB_POLICY",
+      "prototype/validate.py"
+    ],
+    "layout.json#/scenario_keys": [
+      "GENERATED_FROM_CORE",
+      "src/orbitfabric/model/scenario_loader.py"
+    ],
+    "layout.json#/staging": [
+      "LAB_POLICY",
+      "prototype/validate.py"
+    ],
+    "limitations": [
+      "UNRESOLVED",
+      "m1/INVENTORY.md"
+    ]
+  },
+  "content_sha256": "332d9da4beb719a7c4d655c7e5e5aa82b5e9c6a886153da863334c7ab35e5d69",
+  "core": {
+    "commit": "8037759580f251714b3d0ddd9b5ed7058e161d3c",
+    "installed_package_sha256": "4d3be31cd774fc4c9130361b38456fbcded70def79197cf6ac2238725c7e566c",
+    "package_files": 97,
+    "repository": "https://github.com/OrbitFabric/orbitfabric.git",
+    "tag": "v1.4.0",
+    "tree": "20e7d826e6ec74adcd7a4b9f7a9f50892ddebb0d",
+    "version": "1.4.0"
+  },
+  "extraction": {
+    "packages": {
+      "PyYAML": "6.0.3",
+      "pydantic": "2.13.4",
+      "pydantic-core": "2.46.4"
+    },
+    "python": "3.12"
+  },
+  "format_version": "1.0.0",
+  "kind": "orbitfabric.lab.authoring-contract",
+  "limitations": [
+    "JSON Schema exposes structural shapes. Core also applies coercion, model validators, duplicate checks, references and lint.",
+    "A schema default or optional property cannot establish engineering intent.",
+    "Core #273: hyphenated spacecraft IDs, dual-key modes envelope and required scenario mission binding differ from legacy prose.",
+    "Engineering fidelity, runtime timing and human acceptance require independent evidence."
+  ],
+  "sections": {
+    "acceptance-reference.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "af144c3cebcd339b0f390e071c95a6f1c5d1ec07c00ef64f5d72c15082c8c98a",
+      "source": "m1/interfaces/acceptance-reference.schema.json"
+    },
+    "candidate.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "84b778115737c0b82f1b1e725108543fdbcc1e42106129a32e1868bfeeaecf5c",
+      "source": "m1/interfaces/candidate.schema.json"
+    },
+    "core-references.json": {
+      "authority": "GENERATED_FROM_CORE",
+      "sha256": "f569c7ca7c7e93eec8d3f7e1d03849d7bbadca7880a72639f32e21bce838a5e2",
+      "source": "20e7d826e6ec74adcd7a4b9f7a9f50892ddebb0d"
+    },
+    "diagnostics.json": {
+      "authority": "GENERATED_FROM_CORE",
+      "sha256": "f7c6a6740d48d9fd4a9e59374f03f99a6b6f9d16a41f457b9832bf3748e59eb0",
+      "source": [
+        "src/orbitfabric/model/",
+        "src/orbitfabric/lint/",
+        "docs/reference/"
+      ]
+    },
+    "dispositions.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "e1a951f88b12da7bfd661428358195fef00221ed7eb0dbf85a476596116abd6e",
+      "source": "m1/interfaces/dispositions.json"
+    },
+    "engineering-context.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "f5c99745807c7ec8736b841e93e2136db2e347db36d16ea12b60bed054e9351b",
+      "source": "m1/interfaces/engineering-context.schema.json"
+    },
+    "examples.json": {
+      "authority": "GENERATED_FROM_CORE",
+      "sha256": "afd6f9c162b89c3c68554296a825b623ffb2a9e55482c946b50b7d5d4041d1f1",
+      "source": "examples/demo-3u"
+    },
+    "factory-defaults.json": {
+      "authority": "GENERATED_FROM_CORE",
+      "sha256": "38152fcb40b58fcb16ad3d2f36711ed93b9b2e94901e7cfc931819bf32812954",
+      "source": [
+        "src/orbitfabric/model/mission.py",
+        "src/orbitfabric/model/scenario.py"
+      ]
+    },
+    "layout.json": {
+      "authority": "GENERATED_FROM_CORE",
+      "sha256": "7c27f04a595fe9bcf853fad99cc7d9db4e62acd4f3f5b27a6dcb677004df479f",
+      "source": "src/orbitfabric/model/loader.py"
+    },
+    "mission.schema.json": {
+      "authority": "GENERATED_FROM_CORE",
+      "sha256": "3bf65dc956c65930420ce1df9b7a35e35c73c2a52a2254554b3e1efd4472e878",
+      "source": "src/orbitfabric/model/mission.py"
+    },
+    "observed-codes.json": {
+      "authority": "OBSERVED_CORE_BEHAVIOR",
+      "sha256": "acade3b2c074e187e401175fa71ebbed277612a1397e93ca0c440b2ae227ea19",
+      "source": "m1/evidence.py:probes"
+    },
+    "scenario.schema.json": {
+      "authority": "GENERATED_FROM_CORE",
+      "sha256": "9692985f329eb760af8f473dd8be4bde02fc877fdf864bfca58ec74ef6728ef1",
+      "source": "src/orbitfabric/model/scenario.py"
+    },
+    "validation-report.schema.json": {
+      "authority": "LAB_POLICY",
+      "sha256": "28d7eb2f84bc4097d21ce108e526d9fc699a9687bf925f54e995f7239443fb19",
+      "source": "m1/interfaces/validation-report.schema.json"
+    }
+  },
+  "semantic_documents": [
+    "docs/reference/mission-model-v0.1.md",
+    "docs/reference/lint-rules-v0.1.md",
+    "docs/reference/lint-rule-code-stability.md",
+    "docs/reference/scenario-declaration-surface.md",
+    "docs/reference/payload-contract-model.md",
+    "docs/reference/data-product-contract-model.md",
+    "docs/reference/contact-downlink-contract-model.md",
+    "docs/reference/commandability-contract-model.md",
+    "docs/reference/cli-contract-v1.md"
+  ]
+}

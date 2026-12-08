@@ -1,0 +1,13 @@
+test_duplicate_identity_rejected (test_compare.CompareTest.test_duplicate_identity_rejected) ... ok
+test_inventory_order (test_compare.CompareTest.test_inventory_order) ... ok
+test_missing_extra_and_changed (test_compare.CompareTest.test_missing_extra_and_changed) ... ok
+test_timeline_order_is_retained (test_compare.CompareTest.test_timeline_order_is_retained) ... ok
+test_isolated_kits (test_prepare.KitTest.test_isolated_kits) ... ok
+test_pinned_source_allowlist_and_arm_identity (test_prepare_ma00b.IncompleteKitTest.test_pinned_source_allowlist_and_arm_identity) ... ok
+test_pinned_source_allowlist_and_arm_identity (test_prepare_ma00c.ConflictingKitTest.test_pinned_source_allowlist_and_arm_identity) ... ok
+test_isolation_and_byte_identity (test_prepare_pilot02.Pilot02KitTest.test_isolation_and_byte_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.021s
+
+OK

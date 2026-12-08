@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "candidate_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "context_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "decision": {
+      "additionalProperties": false,
+      "properties": {
+        "authority": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "rationale": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "reference": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "authority",
+        "reference",
+        "rationale"
+      ],
+      "type": "object"
+    },
+    "engineering_fidelity": {
+      "enum": [
+        "ENGINEER_REVIEWED"
+      ]
+    },
+    "policy": {
+      "const": "m1-static-review-v1"
+    },
+    "report_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "scope": {
+      "const": "STATIC_DECLARATIONS"
+    },
+    "warning_reviews": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "disposition": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "warning_sha256": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          }
+        },
+        "required": [
+          "warning_sha256",
+          "disposition"
+        ],
+        "type": "object"
+      },
+      "minItems": 0,
+      "type": "array"
+    }
+  },
+  "required": [
+    "candidate_sha256",
+    "report_sha256",
+    "context_sha256",
+    "policy",
+    "decision",
+    "engineering_fidelity",
+    "warning_reviews",
+    "scope"
+  ],
+  "type": "object"
+}

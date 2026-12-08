@@ -1,0 +1,24 @@
+name: M1 contract qualification
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned Core and qualified dependencies
+        run: |
+          git clone --quiet https://github.com/OrbitFabric/orbitfabric.git "$RUNNER_TEMP/core"
+          git -C "$RUNNER_TEMP/core" checkout --detach 8037759580f251714b3d0ddd9b5ed7058e161d3c
+          python -m pip install -c m1/requirements.txt "$RUNNER_TEMP/core"
+      - name: Reproduce authoring contract, test receipts and seal evidence
+        run: bash m1/qualify.sh "$RUNNER_TEMP/core" "$RUNNER_TEMP/m1-review"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m1-review-${{ github.sha }}
+          path: ${{ runner.temp }}/m1-review

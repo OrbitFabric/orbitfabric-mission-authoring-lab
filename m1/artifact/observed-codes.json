@@ -1,0 +1,81 @@
+{
+  "clean": {
+    "bridge_status": "VALIDATED",
+    "emissions": [],
+    "preflight_error": null
+  },
+  "event-warnings": {
+    "bridge_status": "VALIDATED_WITH_WARNINGS",
+    "emissions": [
+      {
+        "code": "OF-EVT-002",
+        "domain": "events",
+        "file": "events.yaml",
+        "message": "event should define downlink priority",
+        "object_id": "boot",
+        "severity": "WARNING",
+        "suggestion": "Add downlink_priority to the event definition."
+      },
+      {
+        "code": "OF-EVT-003",
+        "domain": "events",
+        "file": "events.yaml",
+        "message": "event should define persistence policy",
+        "object_id": "boot",
+        "severity": "WARNING",
+        "suggestion": "Add persistence to the event definition."
+      }
+    ],
+    "preflight_error": null
+  },
+  "missing-spacecraft": {
+    "bridge_status": "REJECTED",
+    "emissions": [
+      {
+        "code": "OF-SYN-002",
+        "domain": null,
+        "file": "spacecraft.yaml",
+        "message": "required Mission Model file is missing",
+        "object_id": null,
+        "severity": "ERROR",
+        "suggestion": "Add the required Mission Model file 'spacecraft.yaml'."
+      }
+    ],
+    "preflight_error": null
+  },
+  "no-initial-mode": {
+    "bridge_status": "REJECTED",
+    "emissions": [
+      {
+        "code": "OF-MODE-001",
+        "domain": "modes",
+        "file": "modes.yaml",
+        "message": "exactly one initial mode must be defined but found 0",
+        "object_id": null,
+        "severity": "ERROR",
+        "suggestion": "Set initial: true on exactly one mode."
+      }
+    ],
+    "preflight_error": null
+  },
+  "noncanonical-path": {
+    "bridge_status": "REJECTED",
+    "emissions": [],
+    "preflight_error": "scenario must bind to ../mission"
+  },
+  "unknown-mode": {
+    "bridge_status": "REJECTED",
+    "emissions": [
+      {
+        "code": "OF-SCN-006",
+        "domain": "scenario",
+        "file": "scenario.yaml",
+        "message": "scenario initial mode references unknown mode 'MISSING'",
+        "object_id": "check-ready",
+        "severity": "ERROR",
+        "suggestion": "Use a mode defined in modes.yaml."
+      }
+    ],
+    "preflight_error": null
+  }
+}

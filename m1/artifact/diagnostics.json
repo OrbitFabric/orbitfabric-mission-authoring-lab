@@ -1,0 +1,1308 @@
+{
+  "codes": {
+    "OF-AUT-001": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L336"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L159"
+        }
+      ]
+    },
+    "OF-AUT-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L337"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L175"
+        }
+      ]
+    },
+    "OF-AUT-003": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L338"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L253"
+        }
+      ]
+    },
+    "OF-AUT-004": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L339"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L196"
+        }
+      ]
+    },
+    "OF-AUT-005": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L340"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L209"
+        }
+      ]
+    },
+    "OF-CAB-001": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L322"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L89"
+        }
+      ]
+    },
+    "OF-CAB-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L323"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L105"
+        }
+      ]
+    },
+    "OF-CAB-003": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L324"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L121"
+        }
+      ]
+    },
+    "OF-CAB-004": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L325"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L45"
+        }
+      ]
+    },
+    "OF-CAB-005": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L326"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L61"
+        }
+      ]
+    },
+    "OF-CAB-006": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L327"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L137"
+        }
+      ]
+    },
+    "OF-CAB-007": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L328"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L369"
+        }
+      ]
+    },
+    "OF-CMD-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L716"
+      ]
+    },
+    "OF-CMD-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L717"
+      ]
+    },
+    "OF-CMD-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L718"
+      ]
+    },
+    "OF-CMD-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L719"
+      ]
+    },
+    "OF-CMD-005": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L720",
+        "docs/reference/lint-rules-v0.1.md#L208"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_commands.py#L29"
+        }
+      ]
+    },
+    "OF-CMD-006": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L721",
+        "docs/reference/lint-rules-v0.1.md#L209"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_commands.py#L46"
+        }
+      ]
+    },
+    "OF-CMD-007": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L722",
+        "docs/reference/lint-rules-v0.1.md#L210"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commands.py#L146"
+        }
+      ]
+    },
+    "OF-CMD-008": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L211"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commands.py#L100"
+        },
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commands.py#L68"
+        }
+      ]
+    },
+    "OF-CMD-009": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L212"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commands.py#L121"
+        }
+      ]
+    },
+    "OF-CON-001": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L301"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_contacts.py#L34"
+        }
+      ]
+    },
+    "OF-CON-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L302"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_contacts.py#L50"
+        }
+      ]
+    },
+    "OF-DL-001": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L310"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_contacts.py#L75"
+        }
+      ]
+    },
+    "OF-DL-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L311"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_contacts.py#L91"
+        }
+      ]
+    },
+    "OF-DL-003": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L312"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_contacts.py#L110"
+        }
+      ]
+    },
+    "OF-DL-004": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L313"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_contacts.py#L142"
+        }
+      ]
+    },
+    "OF-DL-005": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L314"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_contacts.py#L183"
+        }
+      ]
+    },
+    "OF-DP-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L285"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_data_products.py#L29"
+        },
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_data_products.py#L48"
+        }
+      ]
+    },
+    "OF-DP-003": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L286"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_data_products.py#L76"
+        }
+      ]
+    },
+    "OF-DP-006": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L287"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_data_products.py#L99"
+        }
+      ]
+    },
+    "OF-DP-007": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L288"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_data_products.py#L115"
+        }
+      ]
+    },
+    "OF-DP-008": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L289"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_data_products.py#L137"
+        }
+      ]
+    },
+    "OF-EVT-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L796"
+      ]
+    },
+    "OF-EVT-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L797",
+        "docs/reference/lint-rules-v0.1.md#L230"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_events.py#L23"
+        }
+      ]
+    },
+    "OF-EVT-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L798",
+        "docs/reference/lint-rules-v0.1.md#L231"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_events.py#L40"
+        }
+      ]
+    },
+    "OF-EVT-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L799"
+      ]
+    },
+    "OF-FLT-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L937"
+      ]
+    },
+    "OF-FLT-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L938"
+      ]
+    },
+    "OF-FLT-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L939",
+        "docs/reference/lint-rules-v0.1.md#L239"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_faults.py#L22"
+        }
+      ]
+    },
+    "OF-FLT-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L940"
+      ]
+    },
+    "OF-FLT-005": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L941",
+        "docs/reference/lint-rules-v0.1.md#L240"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L192"
+        }
+      ]
+    },
+    "OF-FLT-006": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L942"
+      ]
+    },
+    "OF-ID-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L144",
+        "docs/reference/mission-model-v0.1.md#L358",
+        "docs/reference/mission-model-v0.1.md#L469",
+        "docs/reference/mission-model-v0.1.md#L589",
+        "docs/reference/mission-model-v0.1.md#L711",
+        "docs/reference/mission-model-v0.1.md#L793",
+        "docs/reference/mission-model-v0.1.md#L931",
+        "docs/reference/mission-model-v0.1.md#L1013",
+        "docs/reference/lint-rules-v0.1.md#L151"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L347"
+        }
+      ]
+    },
+    "OF-ID-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L145",
+        "docs/reference/mission-model-v0.1.md#L286",
+        "docs/reference/mission-model-v0.1.md#L359",
+        "docs/reference/mission-model-v0.1.md#L590",
+        "docs/reference/mission-model-v0.1.md#L712",
+        "docs/reference/mission-model-v0.1.md#L794",
+        "docs/reference/mission-model-v0.1.md#L932",
+        "docs/reference/mission-model-v0.1.md#L1014"
+      ]
+    },
+    "OF-ID-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L146"
+      ]
+    },
+    "OF-MODE-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L466",
+        "docs/reference/lint-rules-v0.1.md#L248"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_modes.py#L16"
+        }
+      ]
+    },
+    "OF-MODE-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L467",
+        "docs/reference/lint-rules-v0.1.md#L249"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_modes.py#L32"
+        },
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_modes.py#L45"
+        }
+      ]
+    },
+    "OF-MODE-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L468"
+      ]
+    },
+    "OF-PAY-001": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L266"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_payloads.py#L53"
+        }
+      ]
+    },
+    "OF-PAY-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L267"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_payloads.py#L70"
+        }
+      ]
+    },
+    "OF-PAY-003": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L268"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_payloads.py#L93"
+        }
+      ]
+    },
+    "OF-PAY-004": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L269"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_payloads.py#L106"
+        },
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_payloads.py#L120"
+        }
+      ]
+    },
+    "OF-PAY-005": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L270"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/lint/rules_payloads.py#L144"
+        }
+      ]
+    },
+    "OF-PAY-006": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L271"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/lint/rules_payloads.py#L154"
+        }
+      ]
+    },
+    "OF-PAY-007": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L272"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/lint/rules_payloads.py#L164"
+        }
+      ]
+    },
+    "OF-PAY-008": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L273"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/lint/rules_payloads.py#L174"
+        }
+      ]
+    },
+    "OF-PAY-009": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L274"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/lint/rules_payloads.py#L23"
+        }
+      ]
+    },
+    "OF-PAY-010": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L275"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/lint/rules_payloads.py#L32"
+        }
+      ]
+    },
+    "OF-PKT-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1016"
+      ]
+    },
+    "OF-PKT-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1017",
+        "docs/reference/lint-rules-v0.1.md#L257"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_packets.py#L23"
+        }
+      ]
+    },
+    "OF-PKT-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1018",
+        "docs/reference/lint-rules-v0.1.md#L258"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_packets.py#L40"
+        }
+      ]
+    },
+    "OF-PKT-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1019"
+      ]
+    },
+    "OF-PKT-005": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1020"
+      ]
+    },
+    "OF-POL-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1076"
+      ]
+    },
+    "OF-POL-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1077"
+      ]
+    },
+    "OF-REC-001": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L348"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L278"
+        }
+      ]
+    },
+    "OF-REC-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L349"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L339"
+        }
+      ]
+    },
+    "OF-REC-003": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L350"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_commandability.py#L320"
+        }
+      ]
+    },
+    "OF-REF-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L591",
+        "docs/reference/mission-model-v0.1.md#L1282",
+        "docs/reference/lint-rules-v0.1.md#L181"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L20"
+        }
+      ]
+    },
+    "OF-REF-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L713",
+        "docs/reference/mission-model-v0.1.md#L1283",
+        "docs/reference/lint-rules-v0.1.md#L182"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L40"
+        }
+      ]
+    },
+    "OF-REF-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L795",
+        "docs/reference/mission-model-v0.1.md#L1284",
+        "docs/reference/lint-rules-v0.1.md#L183"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L94"
+        }
+      ]
+    },
+    "OF-REF-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L933",
+        "docs/reference/mission-model-v0.1.md#L1285",
+        "docs/reference/lint-rules-v0.1.md#L184"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L114"
+        }
+      ]
+    },
+    "OF-REF-005": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L934",
+        "docs/reference/mission-model-v0.1.md#L1286",
+        "docs/reference/lint-rules-v0.1.md#L185"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L134"
+        }
+      ]
+    },
+    "OF-REF-006": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L714",
+        "docs/reference/mission-model-v0.1.md#L1287",
+        "docs/reference/lint-rules-v0.1.md#L186"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L60"
+        }
+      ]
+    },
+    "OF-REF-007": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L935",
+        "docs/reference/mission-model-v0.1.md#L1288",
+        "docs/reference/lint-rules-v0.1.md#L187"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L154"
+        }
+      ]
+    },
+    "OF-REF-008": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L715",
+        "docs/reference/mission-model-v0.1.md#L1289",
+        "docs/reference/lint-rules-v0.1.md#L188"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L77"
+        }
+      ]
+    },
+    "OF-REF-009": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L936",
+        "docs/reference/mission-model-v0.1.md#L1290",
+        "docs/reference/lint-rules-v0.1.md#L189"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L172"
+        }
+      ]
+    },
+    "OF-REF-010": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1015",
+        "docs/reference/mission-model-v0.1.md#L1291",
+        "docs/reference/lint-rules-v0.1.md#L190"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_references.py#L213"
+        }
+      ]
+    },
+    "OF-SCN-000": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L358"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L29"
+        }
+      ]
+    },
+    "OF-SCN-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1263",
+        "docs/reference/lint-rules-v0.1.md#L359"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L147"
+        },
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L208"
+        }
+      ]
+    },
+    "OF-SCN-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1264",
+        "docs/reference/lint-rules-v0.1.md#L360"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L176"
+        }
+      ]
+    },
+    "OF-SCN-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1265",
+        "docs/reference/lint-rules-v0.1.md#L361"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L192"
+        }
+      ]
+    },
+    "OF-SCN-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1266",
+        "docs/reference/lint-rules-v0.1.md#L362"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L160"
+        },
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L226"
+        }
+      ]
+    },
+    "OF-SCN-005": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1267",
+        "docs/reference/lint-rules-v0.1.md#L363"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L133"
+        }
+      ]
+    },
+    "OF-SCN-006": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1268",
+        "docs/reference/lint-rules-v0.1.md#L364"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L98"
+        }
+      ]
+    },
+    "OF-SCN-007": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L1269",
+        "docs/reference/lint-rules-v0.1.md#L365"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L115"
+        }
+      ]
+    },
+    "OF-SCN-008": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L366"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L267"
+        }
+      ]
+    },
+    "OF-SCN-009": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L367"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L279"
+        }
+      ]
+    },
+    "OF-SCN-010": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L368"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L291"
+        }
+      ]
+    },
+    "OF-SCN-011": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L369"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L311"
+        }
+      ]
+    },
+    "OF-SCN-012": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L370"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L323"
+        }
+      ]
+    },
+    "OF-SCN-013": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L371"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/scenario_loader.py#L342"
+        }
+      ]
+    },
+    "OF-SCN-014": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L372"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/model/scenario_loader.py#L377"
+        }
+      ]
+    },
+    "OF-SCN-015": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L373"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/model/scenario_loader.py#L391"
+        }
+      ]
+    },
+    "OF-SCN-016": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L374"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/model/scenario_loader.py#L405"
+        }
+      ]
+    },
+    "OF-SCN-017": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L375"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "source": "src/orbitfabric/model/scenario_loader.py#L419"
+        }
+      ]
+    },
+    "OF-STR-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L283",
+        "docs/reference/lint-rules-v0.1.md#L141"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L169"
+        }
+      ]
+    },
+    "OF-STR-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L284",
+        "docs/reference/lint-rules-v0.1.md#L142"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L182"
+        }
+      ]
+    },
+    "OF-STR-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L285",
+        "docs/reference/lint-rules-v0.1.md#L143"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L199"
+        }
+      ]
+    },
+    "OF-STR-010": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L360"
+      ]
+    },
+    "OF-STR-011": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L361"
+      ]
+    },
+    "OF-STR-020": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L470"
+      ]
+    },
+    "OF-SYN-001": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L106"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L45"
+        }
+      ]
+    },
+    "OF-SYN-002": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L107"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L60"
+        }
+      ]
+    },
+    "OF-SYN-003": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L108"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L123"
+        }
+      ]
+    },
+    "OF-SYN-004": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L109"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L135"
+        }
+      ]
+    },
+    "OF-SYN-005": {
+      "documentation": [
+        "docs/reference/lint-rules-v0.1.md#L110"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/model/loader.py#L147"
+        }
+      ]
+    },
+    "OF-TLM-001": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L592",
+        "docs/reference/lint-rules-v0.1.md#L198"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_telemetry.py#L41"
+        }
+      ]
+    },
+    "OF-TLM-002": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L593"
+      ]
+    },
+    "OF-TLM-003": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L594"
+      ]
+    },
+    "OF-TLM-004": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L595"
+      ]
+    },
+    "OF-TLM-005": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L596"
+      ]
+    },
+    "OF-TLM-006": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L597",
+        "docs/reference/lint-rules-v0.1.md#L199"
+      ],
+      "documented_severity": "ERROR",
+      "implementation_sites": [
+        {
+          "severity": "ERROR",
+          "source": "src/orbitfabric/lint/rules_telemetry.py#L61"
+        }
+      ]
+    },
+    "OF-TLM-007": {
+      "documentation": [
+        "docs/reference/mission-model-v0.1.md#L598",
+        "docs/reference/lint-rules-v0.1.md#L200"
+      ],
+      "documented_severity": "WARNING",
+      "implementation_sites": [
+        {
+          "severity": "WARNING",
+          "source": "src/orbitfabric/lint/rules_telemetry.py#L78"
+        }
+      ]
+    }
+  },
+  "context_fields": {
+    "LintFinding": [
+      "severity",
+      "code",
+      "message",
+      "file",
+      "domain",
+      "object_id",
+      "suggestion"
+    ],
+    "ModelDiagnostic": [
+      "severity",
+      "code",
+      "message",
+      "file",
+      "domain",
+      "object_id",
+      "suggestion"
+    ]
+  },
+  "interpretation": "Implementation sites are static keyword call sites. Missing severity is supplied by a helper. See qualification evidence for observed emissions. Documentation alone is not an implemented code.",
+  "transport": {
+    "authority": "LAB_POLICY",
+    "core_code": null,
+    "field": "preflight_error"
+  }
+}

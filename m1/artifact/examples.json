@@ -1,0 +1,49 @@
+{
+  "commandability": [
+    "examples/demo-3u/mission/commandability.yaml"
+  ],
+  "commands": [
+    "examples/demo-3u/mission/commands.yaml"
+  ],
+  "contacts": [
+    "examples/demo-3u/mission/contacts.yaml"
+  ],
+  "data_products": [
+    "examples/demo-3u/mission/data_products.yaml"
+  ],
+  "events": [
+    "examples/demo-3u/mission/events.yaml"
+  ],
+  "faults": [
+    "examples/demo-3u/mission/faults.yaml"
+  ],
+  "mode_transitions": [
+    "examples/demo-3u/mission/modes.yaml"
+  ],
+  "modes": [
+    "examples/demo-3u/mission/modes.yaml"
+  ],
+  "packets": [
+    "examples/demo-3u/mission/packets.yaml"
+  ],
+  "payloads": [
+    "examples/demo-3u/mission/payloads.yaml"
+  ],
+  "policies": [
+    "examples/demo-3u/mission/policies.yaml"
+  ],
+  "scenario": [
+    "examples/demo-3u/scenarios/battery_low_during_payload.yaml",
+    "examples/demo-3u/scenarios/nominal_payload_acquisition.yaml",
+    "examples/demo-3u/scenarios/payload_data_flow_evidence.yaml"
+  ],
+  "spacecraft": [
+    "examples/demo-3u/mission/spacecraft.yaml"
+  ],
+  "subsystems": [
+    "examples/demo-3u/mission/subsystems.yaml"
+  ],
+  "telemetry": [
+    "examples/demo-3u/mission/telemetry.yaml"
+  ]
+}
