@@ -1,0 +1,332 @@
+{
+  "clean": {
+    "core_version": "1.4.0",
+    "files": [
+      {
+        "path": "mission/commands.yaml",
+        "sha256": "287258b629a2b80224a65b8df92b834b28c9d3ae981f43ab2d9c72f6adeac010"
+      },
+      {
+        "path": "mission/events.yaml",
+        "sha256": "fb9b2e59663fe1741488ac52428726f13fd98f2f28cc73db64f022c8ae629999"
+      },
+      {
+        "path": "mission/faults.yaml",
+        "sha256": "c9937c8b205bf4eae66fd0a9ffb97293bcdd53e28dd887b9bafbad08e6b466ad"
+      },
+      {
+        "path": "mission/modes.yaml",
+        "sha256": "bf79c124f2704a193be4d5307eeba46f24098d80057caae7ea8f0cb9b124875b"
+      },
+      {
+        "path": "mission/packets.yaml",
+        "sha256": "6e8164069087d769d8c28dd842a5c568332f642d31d6565804a41fab139e30ef"
+      },
+      {
+        "path": "mission/policies.yaml",
+        "sha256": "86ebc0884738dc4cbd46a18b4b29cedb1cec93908bbf28059dfe4c541996b40a"
+      },
+      {
+        "path": "mission/spacecraft.yaml",
+        "sha256": "2eac3735ee763da9ec019f031f1fe659bd13e6575fadb77b757cb9dcf6497981"
+      },
+      {
+        "path": "mission/subsystems.yaml",
+        "sha256": "9c83df69b3822e89535c5332745fac59139bf373f4aa7810c0b383bb5823a6c3"
+      },
+      {
+        "path": "mission/telemetry.yaml",
+        "sha256": "06e74b00fde34c20cc5be942667f0c1bd0eb48bd5485bd173e96a24479cb71bf"
+      },
+      {
+        "path": "scenarios/review.yaml",
+        "sha256": "9852f2ba58836bfd223ddc0f5611ad5b2df5197692f97b6e91ff600ec5c06c47"
+      }
+    ],
+    "mission": {
+      "diagnostics": [],
+      "status": "PASSED"
+    },
+    "scenarios": [
+      {
+        "file": "review.yaml",
+        "status": "PASSED"
+      }
+    ],
+    "status": "VALIDATED"
+  },
+  "event-warnings": {
+    "core_version": "1.4.0",
+    "files": [
+      {
+        "path": "mission/commands.yaml",
+        "sha256": "287258b629a2b80224a65b8df92b834b28c9d3ae981f43ab2d9c72f6adeac010"
+      },
+      {
+        "path": "mission/events.yaml",
+        "sha256": "e4d9eb97d0fded3e4c4831927ce7a1c022d0d5564c0078f74b7fb76bf6d54bdc"
+      },
+      {
+        "path": "mission/faults.yaml",
+        "sha256": "c9937c8b205bf4eae66fd0a9ffb97293bcdd53e28dd887b9bafbad08e6b466ad"
+      },
+      {
+        "path": "mission/modes.yaml",
+        "sha256": "bf79c124f2704a193be4d5307eeba46f24098d80057caae7ea8f0cb9b124875b"
+      },
+      {
+        "path": "mission/packets.yaml",
+        "sha256": "6e8164069087d769d8c28dd842a5c568332f642d31d6565804a41fab139e30ef"
+      },
+      {
+        "path": "mission/policies.yaml",
+        "sha256": "86ebc0884738dc4cbd46a18b4b29cedb1cec93908bbf28059dfe4c541996b40a"
+      },
+      {
+        "path": "mission/spacecraft.yaml",
+        "sha256": "2eac3735ee763da9ec019f031f1fe659bd13e6575fadb77b757cb9dcf6497981"
+      },
+      {
+        "path": "mission/subsystems.yaml",
+        "sha256": "cb41ff1751eded4a62fd50bcb4421557e4075884824045939717eed0da844d3a"
+      },
+      {
+        "path": "mission/telemetry.yaml",
+        "sha256": "06e74b00fde34c20cc5be942667f0c1bd0eb48bd5485bd173e96a24479cb71bf"
+      },
+      {
+        "path": "scenarios/review.yaml",
+        "sha256": "9852f2ba58836bfd223ddc0f5611ad5b2df5197692f97b6e91ff600ec5c06c47"
+      }
+    ],
+    "mission": {
+      "diagnostics": [
+        {
+          "code": "OF-EVT-002",
+          "domain": "events",
+          "file": "events.yaml",
+          "message": "event should define downlink priority",
+          "object_id": "boot",
+          "severity": "WARNING",
+          "suggestion": "Add downlink_priority to the event definition."
+        },
+        {
+          "code": "OF-EVT-003",
+          "domain": "events",
+          "file": "events.yaml",
+          "message": "event should define persistence policy",
+          "object_id": "boot",
+          "severity": "WARNING",
+          "suggestion": "Add persistence to the event definition."
+        }
+      ],
+      "status": "PASSED WITH WARNINGS"
+    },
+    "scenarios": [
+      {
+        "file": "review.yaml",
+        "status": "PASSED"
+      }
+    ],
+    "status": "VALIDATED_WITH_WARNINGS"
+  },
+  "missing-spacecraft": {
+    "core_version": "1.4.0",
+    "files": [
+      {
+        "path": "mission/commands.yaml",
+        "sha256": "287258b629a2b80224a65b8df92b834b28c9d3ae981f43ab2d9c72f6adeac010"
+      },
+      {
+        "path": "mission/events.yaml",
+        "sha256": "e4d9eb97d0fded3e4c4831927ce7a1c022d0d5564c0078f74b7fb76bf6d54bdc"
+      },
+      {
+        "path": "mission/faults.yaml",
+        "sha256": "c9937c8b205bf4eae66fd0a9ffb97293bcdd53e28dd887b9bafbad08e6b466ad"
+      },
+      {
+        "path": "mission/modes.yaml",
+        "sha256": "bf79c124f2704a193be4d5307eeba46f24098d80057caae7ea8f0cb9b124875b"
+      },
+      {
+        "path": "mission/packets.yaml",
+        "sha256": "6e8164069087d769d8c28dd842a5c568332f642d31d6565804a41fab139e30ef"
+      },
+      {
+        "path": "mission/policies.yaml",
+        "sha256": "86ebc0884738dc4cbd46a18b4b29cedb1cec93908bbf28059dfe4c541996b40a"
+      },
+      {
+        "path": "mission/subsystems.yaml",
+        "sha256": "cb41ff1751eded4a62fd50bcb4421557e4075884824045939717eed0da844d3a"
+      },
+      {
+        "path": "mission/telemetry.yaml",
+        "sha256": "06e74b00fde34c20cc5be942667f0c1bd0eb48bd5485bd173e96a24479cb71bf"
+      },
+      {
+        "path": "scenarios/review.yaml",
+        "sha256": "9852f2ba58836bfd223ddc0f5611ad5b2df5197692f97b6e91ff600ec5c06c47"
+      }
+    ],
+    "mission": {
+      "diagnostics": [
+        {
+          "code": "OF-SYN-002",
+          "domain": null,
+          "file": "spacecraft.yaml",
+          "message": "required Mission Model file is missing",
+          "object_id": null,
+          "severity": "ERROR",
+          "suggestion": "Add the required Mission Model file 'spacecraft.yaml'."
+        }
+      ],
+      "status": "STRUCTURAL_FAILURE"
+    },
+    "scenarios": [],
+    "status": "REJECTED"
+  },
+  "no-initial-mode": {
+    "core_version": "1.4.0",
+    "files": [
+      {
+        "path": "mission/commands.yaml",
+        "sha256": "287258b629a2b80224a65b8df92b834b28c9d3ae981f43ab2d9c72f6adeac010"
+      },
+      {
+        "path": "mission/events.yaml",
+        "sha256": "fb9b2e59663fe1741488ac52428726f13fd98f2f28cc73db64f022c8ae629999"
+      },
+      {
+        "path": "mission/faults.yaml",
+        "sha256": "c9937c8b205bf4eae66fd0a9ffb97293bcdd53e28dd887b9bafbad08e6b466ad"
+      },
+      {
+        "path": "mission/modes.yaml",
+        "sha256": "bf7c9a787f0ad28337fb2dafc30835482df31c00ad17b654e69b57fb9602766c"
+      },
+      {
+        "path": "mission/packets.yaml",
+        "sha256": "6e8164069087d769d8c28dd842a5c568332f642d31d6565804a41fab139e30ef"
+      },
+      {
+        "path": "mission/policies.yaml",
+        "sha256": "86ebc0884738dc4cbd46a18b4b29cedb1cec93908bbf28059dfe4c541996b40a"
+      },
+      {
+        "path": "mission/spacecraft.yaml",
+        "sha256": "2eac3735ee763da9ec019f031f1fe659bd13e6575fadb77b757cb9dcf6497981"
+      },
+      {
+        "path": "mission/subsystems.yaml",
+        "sha256": "9c83df69b3822e89535c5332745fac59139bf373f4aa7810c0b383bb5823a6c3"
+      },
+      {
+        "path": "mission/telemetry.yaml",
+        "sha256": "06e74b00fde34c20cc5be942667f0c1bd0eb48bd5485bd173e96a24479cb71bf"
+      },
+      {
+        "path": "scenarios/review.yaml",
+        "sha256": "9852f2ba58836bfd223ddc0f5611ad5b2df5197692f97b6e91ff600ec5c06c47"
+      }
+    ],
+    "mission": {
+      "diagnostics": [
+        {
+          "code": "OF-MODE-001",
+          "domain": "modes",
+          "file": "modes.yaml",
+          "message": "exactly one initial mode must be defined but found 0",
+          "object_id": null,
+          "severity": "ERROR",
+          "suggestion": "Set initial: true on exactly one mode."
+        }
+      ],
+      "status": "FAILED"
+    },
+    "scenarios": [
+      {
+        "file": "review.yaml",
+        "status": "PASSED"
+      }
+    ],
+    "status": "REJECTED"
+  },
+  "noncanonical-path": {
+    "core_version": "1.4.0",
+    "mission": {
+      "status": "NOT_RUN"
+    },
+    "preflight_error": "scenario must bind to ../mission",
+    "scenarios": [],
+    "status": "REJECTED"
+  },
+  "unknown-mode": {
+    "core_version": "1.4.0",
+    "files": [
+      {
+        "path": "mission/commands.yaml",
+        "sha256": "287258b629a2b80224a65b8df92b834b28c9d3ae981f43ab2d9c72f6adeac010"
+      },
+      {
+        "path": "mission/events.yaml",
+        "sha256": "fb9b2e59663fe1741488ac52428726f13fd98f2f28cc73db64f022c8ae629999"
+      },
+      {
+        "path": "mission/faults.yaml",
+        "sha256": "c9937c8b205bf4eae66fd0a9ffb97293bcdd53e28dd887b9bafbad08e6b466ad"
+      },
+      {
+        "path": "mission/modes.yaml",
+        "sha256": "bf79c124f2704a193be4d5307eeba46f24098d80057caae7ea8f0cb9b124875b"
+      },
+      {
+        "path": "mission/packets.yaml",
+        "sha256": "6e8164069087d769d8c28dd842a5c568332f642d31d6565804a41fab139e30ef"
+      },
+      {
+        "path": "mission/policies.yaml",
+        "sha256": "86ebc0884738dc4cbd46a18b4b29cedb1cec93908bbf28059dfe4c541996b40a"
+      },
+      {
+        "path": "mission/spacecraft.yaml",
+        "sha256": "2eac3735ee763da9ec019f031f1fe659bd13e6575fadb77b757cb9dcf6497981"
+      },
+      {
+        "path": "mission/subsystems.yaml",
+        "sha256": "9c83df69b3822e89535c5332745fac59139bf373f4aa7810c0b383bb5823a6c3"
+      },
+      {
+        "path": "mission/telemetry.yaml",
+        "sha256": "06e74b00fde34c20cc5be942667f0c1bd0eb48bd5485bd173e96a24479cb71bf"
+      },
+      {
+        "path": "scenarios/review.yaml",
+        "sha256": "adfc5bba568d148c91d772eb59d175d5a6563bd1ffd398f91b4b0d314c5b5d98"
+      }
+    ],
+    "mission": {
+      "diagnostics": [],
+      "status": "PASSED"
+    },
+    "scenarios": [
+      {
+        "diagnostics": [
+          {
+            "code": "OF-SCN-006",
+            "domain": "scenario",
+            "file": "scenario.yaml",
+            "message": "scenario initial mode references unknown mode 'MISSING'",
+            "object_id": "check-ready",
+            "severity": "ERROR",
+            "suggestion": "Use a mode defined in modes.yaml."
+          }
+        ],
+        "file": "review.yaml",
+        "status": "FAILED"
+      }
+    ],
+    "status": "REJECTED"
+  }
+}

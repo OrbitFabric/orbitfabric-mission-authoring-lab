@@ -37,7 +37,7 @@
       "m1/INVENTORY.md"
     ]
   },
-  "content_sha256": "5e75af4558c1657089b8591cef1353348bc5f179a1a51a85176eaf45cfc7e02d",
+  "content_sha256": "332d9da4beb719a7c4d655c7e5e5aa82b5e9c6a886153da863334c7ab35e5d69",
   "core": {
     "commit": "8037759580f251714b3d0ddd9b5ed7058e161d3c",
     "installed_package_sha256": "4d3be31cd774fc4c9130361b38456fbcded70def79197cf6ac2238725c7e566c",
@@ -120,6 +120,11 @@
       "authority": "GENERATED_FROM_CORE",
       "sha256": "3bf65dc956c65930420ce1df9b7a35e35c73c2a52a2254554b3e1efd4472e878",
       "source": "src/orbitfabric/model/mission.py"
+    },
+    "observed-codes.json": {
+      "authority": "OBSERVED_CORE_BEHAVIOR",
+      "sha256": "acade3b2c074e187e401175fa71ebbed277612a1397e93ca0c440b2ae227ea19",
+      "source": "m1/evidence.py:probes"
     },
     "scenario.schema.json": {
       "authority": "GENERATED_FROM_CORE",

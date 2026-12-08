@@ -180,7 +180,11 @@ def generate(core):
         "examples.json": ("GENERATED_FROM_CORE", "examples/demo-3u"),
         "core-references.json": ("GENERATED_FROM_CORE", pin["tree"]),
         "diagnostics.json": ("GENERATED_FROM_CORE", [MODEL, LINT, DOCS])}
-    for path in sorted((ROOT / "m1/interfaces").glob("*.json")):
+    data["observed-codes.json"] = json.loads((ROOT / "m1/evidence/observed-codes.json").read_bytes())
+    authorities["observed-codes.json"] = ("OBSERVED_CORE_BEHAVIOR", "m1/evidence.py:probes")
+    for name in ("engineering-context.schema.json", "candidate.schema.json", "validation-report.schema.json",
+                 "acceptance-reference.schema.json", "dispositions.json"):
+        path = ROOT / "m1/interfaces" / name
         data[path.name] = json.loads(path.read_bytes())
         authorities[path.name] = ("LAB_POLICY", "m1/interfaces/" + path.name)
     manifest = {

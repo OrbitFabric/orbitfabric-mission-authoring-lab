@@ -1,0 +1,6 @@
+pydantic==2.13.4
+pydantic-core==2.46.4
+PyYAML==6.0.3
+jsonschema==4.26.0
+rfc8785==0.1.4
+typer==0.29.3

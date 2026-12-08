@@ -1,0 +1,17 @@
+test_q08_revision_and_acceptance (test_binding.Bindings.test_q08_revision_and_acceptance) ... ok
+test_q09_authority_and_history (test_binding.Bindings.test_q09_authority_and_history) ... ok
+test_q09_warning_disposition (test_binding.Bindings.test_q09_warning_disposition) ... ok
+test_q01_provenance (test_contract.Cases.test_q01_provenance) ... ok
+test_q02_layout (test_contract.Cases.test_q02_layout) ... ok
+test_q03_structural_parity (test_contract.Cases.test_q03_structural_parity) ... ok
+test_q04_scenario_binding (test_contract.Cases.test_q04_scenario_binding) ... ok
+test_q05_diagnostics (test_contract.Cases.test_q05_diagnostics) ... ok
+test_q06_engineering_gap (test_contract.Cases.test_q06_engineering_gap) ... ok
+test_q06_public_demo_argument_bound (test_contract.Cases.test_q06_public_demo_argument_bound) ... ok
+test_q07_integrity_and_determinism (test_contract.Cases.test_q07_integrity_and_determinism) ... ok
+test_q10_external_consumer (test_contract.Cases.test_q10_external_consumer) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.195s
+
+OK
