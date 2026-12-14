@@ -20,7 +20,7 @@ class Feedback(unittest.TestCase):
         (self.root / "context.json").write_text('{"issues":[],"facts":[],"decisions":[]}')
         self.app = Gateway(base / "store", os.environ["M1_CORE"])
         self.sid = self.app.create()["session"]
-        self.author = AuthorOperations(self.app, self.root)
+        self.author = AuthorOperations(self.app, self.sid, self.root)
 
     def test_discovery_feedback_and_history(self):
         self.assertEqual(self.author.discover()["value"]["content_sha256"], CONTRACT)

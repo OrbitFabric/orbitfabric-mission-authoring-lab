@@ -5,9 +5,9 @@ import os
 import sys
 
 from m2.admission import GatewayError, require, strict_json
-from m2.gateway import Gateway
+from m2.review import OperatorGateway
 
-OPERATIONS = {"create", "discover", "submit", "validate", "inspect", "history"}
+OPERATIONS = {"create", "discover", "submit", "validate", "inspect", "history", "accept", "export"}
 
 
 def main():
@@ -20,7 +20,7 @@ def main():
         except (ValueError, RecursionError):
             raise GatewayError("REQUEST", "malformed request") from None
         require(isinstance(args, dict), "REQUEST", "object required")
-        app = Gateway(os.environ["M2_STORE"], os.environ["M1_CORE"])
+        app = OperatorGateway(os.environ["M2_STORE"], os.environ["M1_CORE"])
         op = getattr(app, sys.argv[1])
         try:
             inspect.signature(op).bind(**args)

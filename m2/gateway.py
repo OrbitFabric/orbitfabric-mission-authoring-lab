@@ -1,7 +1,6 @@
 """Local application operations. Construction and path selection belong to the operator."""
 import base64
 import json
-import os
 from pathlib import Path
 import subprocess
 import sys
@@ -51,10 +50,13 @@ def validation(j, revision):
 def summary(j, revision):
     _, event = validation(j, revision)
     accepted = bool(j.accepted and j.events[j.accepted]["revision"] == revision)
+    context = json.loads((j.objects / revision / "context.json").read_bytes())
+    blocked = any(i["kind"] == "AUTHORING_BLOCKER" and i["state"] == "OPEN" for i in context["issues"])
+    review = "ACCEPTED" if accepted else "BLOCKED" if blocked else "PENDING"
     return {"revision": revision, "predecessor": j.events[revision]["predecessor"],
             "custody": "CURRENT" if revision == j.current else "SUPERSEDED",
             "validation": event["status"] if event else "NOT_RUN",
-            "engineering_review": "ACCEPTED" if accepted else "PENDING", "runtime": "NOT_RUN"}
+            "engineering_review": review, "runtime": "NOT_RUN"}
 
 
 class Gateway(Store):
@@ -116,21 +118,29 @@ class Gateway(Store):
 
 class AuthorOperations:
     """Operator-mediated facade. The operator supplies the exchange path separately."""
-    def __init__(self, gateway, source):
+    def __init__(self, gateway, session, source):
+        self._session = session
         self._gateway = gateway
         self._source = Path(source)
 
+    def _check(self, session):
+        require(session == self._session, "REQUEST", "session outside exchange scope")
+
     def submit(self, session, predecessor):
+        self._check(session)
         return self._gateway.submit(session, predecessor, self._source)
 
     def discover(self, **selection):
         return self._gateway.discover(**selection)
 
     def validate(self, session, revision):
+        self._check(session)
         return self._gateway.validate(session, revision)
 
     def inspect(self, session, revision):
+        self._check(session)
         return self._gateway.inspect(session, revision)
 
     def history(self, session, **page):
+        self._check(session)
         return self._gateway.history(session, **page)
