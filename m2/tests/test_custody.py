@@ -9,7 +9,7 @@ import unittest
 
 from m1 import consumer
 from m2.admission import ART, GatewayError
-from m2.store import Store
+from m2.store import publish_new, Store
 
 
 class Custody(unittest.TestCase):
@@ -50,8 +50,23 @@ class Custody(unittest.TestCase):
         with self.assertRaisesRegex(GatewayError, "changed"), reopen.locked(self.sid):
             pass
 
+    def test_new_destination_created_after_precheck(self):
+        stage = self.base / "ready"
+        stage.mkdir()
+        (stage / "payload").write_text("prepared")
+        dest = self.base / "destination"
+        self.assertFalse(dest.exists())
+        # A concurrent creator reserved even an empty directory after precheck.
+        subprocess.run(["mkdir", str(dest)], check=True)
+        ino = dest.stat().st_ino
+        with self.assertRaisesRegex(GatewayError, "destination exists"):
+            publish_new(stage, dest)
+        self.assertEqual(dest.stat().st_ino, ino)
+        self.assertEqual(list(dest.iterdir()), [])
+        self.assertEqual((stage / "payload").read_text(), "prepared")
+
     def test_interrupted_submit_and_restart(self):
-        code = ("from m2.store import Store; import os, sys; "
+        code = ("from m2.store import publish_new, Store; import os, sys; "
                 "Store(sys.argv[1], os.environ['M1_CORE']).submit(sys.argv[2], None, sys.argv[3])")
         for point, expected in (("submit-before", 0), ("submit-after", 1)):
             proc = subprocess.run([sys.executable, "-c", code, self.store.root, self.sid, self.source],

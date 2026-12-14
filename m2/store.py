@@ -13,10 +13,18 @@ import tempfile
 import uuid
 
 from m1 import contract
-from m2.admission import acquire, ART, CONTRACT, GatewayError, require
+from m2.admission import acquire, acquire_file, directory, ART, CONTRACT, GatewayError, require
 
 HEX = re.compile("[0-9a-f]{64}")
 SID = re.compile("[0-9a-f]{32}")
+
+
+def stored_bytes(path, limit):
+    try:
+        with directory(path.parent) as fd:
+            return acquire_file(fd, path.name, limit)
+    except (ValueError, OSError) as exc:
+        raise GatewayError("INTEGRITY", "unsafe or unreadable custody entry") from exc
 
 
 def sync(path):
@@ -65,7 +73,7 @@ def index_for(core):
 
 class Store:
     def __init__(self, root, core):
-        self.root = Path(root).absolute()
+        self.root = Path(os.path.abspath(root))
         self.core = Path(core).resolve()
         self.root.mkdir(mode=0o700, exist_ok=True)
         private(self.root)
@@ -127,12 +135,12 @@ class Journal:
         self.events = {}
         self.current = self.accepted = None
         try:
-            self.head = json.loads((path / "HEAD").read_bytes())
+            self.head = json.loads(stored_bytes(path / "HEAD", 80))
             key = self.head
             while key is not None:
                 require(isinstance(key, str) and HEX.fullmatch(key) and key not in self.events,
                         "INTEGRITY", "invalid event link")
-                raw = (self.objects / key / "event.json").read_bytes()
+                raw = stored_bytes(self.objects / key / "event.json", 8 << 20)
                 require(contract.digest(raw) == key, "INTEGRITY", "event digest mismatch")
                 event = json.loads(raw)
                 require(event["session"] == path.name, "INTEGRITY", "session mismatch")
@@ -158,7 +166,7 @@ class Journal:
         event = self.events.get(revision)
         require(event and event["kind"] == "submit", "MISSING", "unknown session revision")
         path = self.objects / revision
-        raw = (path / "context.json").read_bytes()
+        raw = stored_bytes(path / "context.json", 65536)
         bound = event["bound"]
         require(contract.digest(raw) == event["context_bytes_sha256"] and
                 contract.identity(json.loads(raw)) == bound["context_sha256"], "INTEGRITY", "context changed")

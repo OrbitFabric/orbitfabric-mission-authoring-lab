@@ -30,8 +30,12 @@ def require(condition, code, message):
         raise GatewayError(code, message)
 
 
+class InputProblem(ValueError):
+    """Fixed transport reason safe to retain in rejection evidence."""
+
+
 def invalid(message):
-    raise ValueError(message)
+    raise InputProblem(message)
 
 
 def strict_json(raw):
@@ -79,6 +83,8 @@ def check_yaml(raw, folder):
         count += 1
         if count > 8192 or depth > 32:
             invalid("YAML complexity limit")
+    # The pinned native loader opens UTF-8 text. Reject other encodings at the boundary.
+    raw.decode("utf-8")
     value = yaml.load(raw, Loader=PlainLoader)
     if folder == "scenarios":
         ref = value.get("mission") if isinstance(value, dict) else None
@@ -169,5 +175,5 @@ def acquire(source, stage, index):
         raise GatewayError("PREFLIGHT", "engineering context schema") from None
     except (ValueError, TypeError, OSError, yaml.YAMLError, RecursionError, OverflowError) as exc:
         # Never persist raw parser snippets, author-controlled paths or bytes.
-        msg = str(exc) if type(exc) is ValueError and len(str(exc)) < 80 else "invalid submission"
+        msg = str(exc) if isinstance(exc, InputProblem) else "invalid submission"
         raise GatewayError("PREFLIGHT", msg) from None

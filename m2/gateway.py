@@ -94,7 +94,8 @@ class Gateway(Store):
             key = j.record("validate", **data)
             return {"validation_id": key, "kind": "validate", "session": session, "previous": j.head, **data}
 
-    def inspect(self, session, revision, include_bytes=False):
+    def inspect(self, session, revision, include_bytes=False, attempt_offset=0):
+        require(type(attempt_offset) is int and attempt_offset >= 0, "REQUEST", "invalid attempt offset")
         require(isinstance(include_bytes, bool), "REQUEST", "include_bytes requires boolean")
         with self.locked(session) as j:
             path, bound, context = j.snapshot(revision)
@@ -102,6 +103,10 @@ class Gateway(Store):
             result = dict(session=session, **summary(j, revision), bound=bound, context=context,
                           candidate_sha256=contract.identity(bound), validation_id=key, evidence=event,
                           acceptance=j.events[j.accepted] if j.accepted and revision == j.current else None)
+            attempts = [{"validation_id": k, "status": e["status"]} for k, e in j.events.items()
+                        if e["kind"] == "validate" and e["revision"] == revision]
+            result["validation_attempts"] = attempts[attempt_offset:attempt_offset+32]
+            result["total_attempts"] = len(attempts)
             if include_bytes:
                 result["yaml_base64"] = {f["path"]: base64.b64encode(
                     (path / "workspace" / f["path"]).read_bytes()).decode() for f in bound["files"]}
